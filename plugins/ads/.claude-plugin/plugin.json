@@ -1,0 +1,9 @@
+{
+  "name": "ads",
+  "description": "Media buying for e-commerce: break-even ROAS, performance drops, cut or scale, platform vs store ROAS, Meta, Google, TikTok and other platforms, creative testing, weekly reports and account audits. Made by TrueROAS.",
+  "author": { "name": "TrueROAS", "url": "https://www.trueroas.com" },
+  "homepage": "https://github.com/TrueROAS/marketing-skills",
+  "repository": "https://github.com/TrueROAS/marketing-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["media buying", "meta ads", "google ads", "tiktok ads", "roas", "ecommerce", "attribution", "performance marketing"]
+}
