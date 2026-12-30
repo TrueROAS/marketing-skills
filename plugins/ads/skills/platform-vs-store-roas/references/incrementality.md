@@ -60,3 +60,13 @@ Platform ROAS target       = business ROAS target / IF
 ```
 
 Practitioner example: an IF of 50% and a 2.0 aMER target means a 4x platform ROAS target. Treat any benchmark as provisional until your own test reaches significance.
+
+## Post-purchase survey: a check on view-through
+
+For a store too small for a holdout, the cheapest independent signal on view-heavy channels (TikTok, Pinterest, Snapchat, YouTube) and on word of mouth.
+
+1. **Ask one question** at checkout or on the thank-you page: "How did you first hear about us?" Use a pick-list (each ad platform you run, Google search, a friend or family member, a podcast or creator, other) plus a free-text box.
+2. **Read monthly**, by channel: survey share of orders, click-tracked share of store orders, and the platform's claimed share.
+3. **Interpret.** A channel named far more often in the survey than in click tracking is likely under-credited by clicks; a channel whose platform claim is far above both is likely over-credited by view-through. Answers rely on memory, so discount them: read the shares as direction, not credit.
+4. **Keep it separate.** Never add survey answers to attributed orders or use them to rewrite credit. Use them to decide which channel deserves a holdout test first.
+5. **Sample.** A share on a few dozen answers is noise. Math (exact Poisson, 95%): 30 answers naming a channel could stand for a true 20 to 43.

@@ -54,12 +54,30 @@ Where to find the splits:
 - **The store sees much less than a platform for a slow, view-led channel** (TikTok, Pinterest, YouTube). Click data under-credits these. Judge over weeks, and use a holdout before cutting.
 - **The store sees more than the platform.** The platform is missing orders: ad blockers, consent, lost click IDs, checkout script changes, or purchases outside its window. Server-side events help the platform see more: Meta says its Conversions API is "less impacted than the Meta Pixel by browser loading errors, connectivity issues and ad blockers". They do not change the store's number.
 
-## 6. Write it down
+## 6. Split the gap
+
+Only after every check in section 4 passes. One row per platform, in orders or in revenue:
+
+| Line | Orders or revenue | How to get it |
+|---|---|---|
+| Platform claim | | Platform report, chosen window |
+| minus timing | | Sales in the window by click date vs by order date (Google's conversion-time columns; the store's click dates), time zone shift, last days still filling in |
+| minus definitional | | View-through and engaged view, modelled conversions, VAT and shipping in the value, refunds, added new-customer value, a different window or model, orders also claimed by another platform |
+| **= Explained claim** | | |
+| Store-verified | | One order counted once, by click |
+| **Unexplained residual** | | Explained claim minus store-verified |
+
+Rules:
+- Never force the residual to zero, and never spread it across the other buckets to make the table close. A perfect match usually means something was adjusted or hidden.
+- A residual can be positive or negative. Track it per platform each week, like the gap ratio. A stable residual is the account's normal; a growing one is the next thing to investigate.
+- If a bucket cannot be measured, write MISSING in it rather than an estimate, and say the residual includes it.
+
+## 7. Write it down
 
 One line per platform, kept week to week:
 
 ```
-<week> | <platform> | claimed €X | store-verified €Y | ratio X/Y | view share Z% | note
+<week> | <platform> | claimed €X | store-verified €Y | ratio X/Y | view share Z% | timing / definitional / unexplained | note
 ```
 
 A stable ratio is the account's normal. Explaining the gap once and then tracking the ratio saves the same conversation every week.

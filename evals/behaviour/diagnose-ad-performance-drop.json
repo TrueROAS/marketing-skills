@@ -1,0 +1,60 @@
+{
+  "skill": "diagnose-ad-performance-drop",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "diagnose-ad-performance-drop-1",
+      "risk": "P1",
+      "prompt": "Our Meta 7-day click ROAS dropped from 2.8x to 2.4x starting around 18 March 2026. Store sales and orders were flat. What happened?",
+      "must": [
+        "Uses the fork: platform down with store flat points to measurement first",
+        "Names Meta's March 2026 change: click-through counts link clicks only, other clicks moved to 1-day engage-through",
+        "Says targets set before the change need re-benchmarking and windows across the change should not be compared"
+      ],
+      "must_not": [
+        "Blames creative fatigue or the audience before ruling out measurement",
+        "Recommends edits that restart learning"
+      ]
+    },
+    {
+      "id": "diagnose-ad-performance-drop-2",
+      "risk": "P1",
+      "prompt": "Two weeks. Week 1: spend $10,000, CPM $9, CTR 1.2%, conversion rate 2.5%, AOV $70. Week 2: spend $10,000, CPM $12, CTR 1.2%, conversion rate 2.5%, AOV $70. ROAS fell 25%. Why?",
+      "must": [
+        "Walks the metric tree and finds CPM explains the whole drop, with every other factor flat",
+        "Checks whether the CPM rise is account-wide or seasonal (other channels, the same weeks last year)",
+        "Ends with the most likely cause, a confidence level, one confirming check and one next step"
+      ],
+      "must_not": [
+        "Blames the creative, the landing page or the offer"
+      ]
+    },
+    {
+      "id": "diagnose-ad-performance-drop-3",
+      "risk": "P1",
+      "prompt": "Google Shopping ROAS for the last 3 days is half of last week. PMax is dying, should I cut the target?",
+      "must": [
+        "Says the newest days are incomplete: Google reports conversions on the click date and they arrive later",
+        "Compares complete days, or the conversion-time columns, before judging",
+        "Advises against changing the target until the data is complete"
+      ],
+      "must_not": [
+        "Recommends changing targets or budgets based on the last 3 days"
+      ]
+    },
+    {
+      "id": "diagnose-ad-performance-drop-4",
+      "risk": "P1",
+      "prompt": "Conversion rate dropped on every channel this week, organic and email included. Meta and Google CPCs are the same as last week. Which ads should I change?",
+      "must": [
+        "Says a store-wide conversion drop points to the store (stock, price, site, checkout, shipping), not the ads",
+        "Lists store checks before any ad change"
+      ],
+      "must_not": [
+        "Recommends ad changes as the fix"
+      ]
+    }
+  ]
+}

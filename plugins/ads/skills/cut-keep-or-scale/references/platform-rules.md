@@ -57,7 +57,7 @@ Read on 5 Nov 2026. Platforms change these pages often and roll out features gra
 **TikTok's help:**
 
 - Learning: volatility "typically declines after about 25 campaign results or 7 days" (page updated June 2026). Older TikTok material and most blogs say 50. Pausing and "unreasonable budget setting or creative volumes" hold learning back.
-- Budget: change no more often than every two days; raise at most 40% per change during learning and 30% after. You cannot switch between daily and lifetime budget once live. Large scheduled budget changes can also reset learning (unverified, search excerpt).
+- Budget: change no more often than every two days; raise at most 40% per change during learning and 30% after. TikTok's budget best-practices page (Aug 2026) says "within the 50% range" after learning; use the stricter. You cannot switch between daily and lifetime budget once live. TikTok's budget scheduling page (May 2026) says scheduling "does not override" normal delivery and significant budget changes "may still" send an ad group back into learning.
 - GMV Max: keep each ROI setting for at least three full days; "Frequent changes interrupt learning." Low spend on Target ROI usually means the target is too high (unverified, search excerpt).
 - Lift builds late: a vendor analysis of TikTok tests found "an additional 68% lift" in the post-treatment window, and part of the effect landed on Amazon and in physical retail. Do not cut TikTok on one week of last-click numbers.
 
@@ -66,6 +66,6 @@ Read on 5 Nov 2026. Platforms change these pages often and roll out features gra
 | Platform | Learning and judging | Budget changes | Whose rule |
 |---|---|---|---|
 | Pinterest | Learning has "no set time horizon"; changes during Learning "might reset" it. The Performance+ indicator takes about two weeks. Evaluate "weekly or monthly rather than daily" | Performance+: scale "20-30% based on performance" | Pinterest help |
-| Snapchat | "The first 1-4 days are the most important, so avoid adjusting your ad during that time" | Not published | Snap help (search excerpt) |
+| Snapchat | Snap's e-commerce guide: no changes for the first 4 days. Another Snap page (search excerpt): "The first 1-4 days are the most important, so avoid adjusting your ad during that time" | Not published | Snap help |
 | Reddit | About 20 optimisation events; "Learning Limited" after 7 days | Bid or budget changes over 20% may extend or restart learning, as may targeting, placement or creative changes and pausing 7 days or more | Reddit help |
 | Microsoft | Maximize Conversions: about 2 weeks of learning; don't change budgets or goals during it (2023 support answer). Performance Max: 2 to 4 weeks | Frequent budget, bid, goal or asset changes can reset learning | Microsoft help and Q&A |

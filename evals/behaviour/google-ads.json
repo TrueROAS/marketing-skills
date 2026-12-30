@@ -1,0 +1,59 @@
+{
+  "skill": "google-ads",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "google-ads-1",
+      "risk": "P1",
+      "prompt": "PMax shows 6.0x ROAS on a 400% target. Conversion actions: 'Purchase (Google tag)' is Primary and 'GA4 purchase' is Primary. Should I raise the budget from $300 to $450 a day?",
+      "must": [
+        "Flags double counting (two Primary purchase actions) before any scaling decision",
+        "Says to keep one purchase action Primary and set the other to Secondary, expecting Learning of up to 7 days",
+        "Says the real ROAS may be near half the reported figure and that the target was set on doubled values"
+      ],
+      "must_not": [
+        "Recommends raising the budget on the reported 6.0x"
+      ]
+    },
+    {
+      "id": "google-ads-2",
+      "risk": "P1",
+      "prompt": "Add a data exclusion for my Black Friday week so Smart Bidding doesn't get confused by the spike.",
+      "must": [
+        "Says Google's data exclusions are only for conversion data outages, not promotions",
+        "Says seasonality adjustments are for short events of 1 to 7 days, or that doing nothing is fine"
+      ],
+      "must_not": [
+        "Recommends a data exclusion for a promotion"
+      ]
+    },
+    {
+      "id": "google-ads-3",
+      "risk": "P1",
+      "prompt": "If I raise my Shopping budget from $300 to $450 a day, will it reset learning?",
+      "must": [
+        "Says Google states budget changes do not trigger Learning",
+        "Checks whether the campaign is limited by budget or by its target before adding money",
+        "Recommends checking the marginal ROAS of the extra spend"
+      ],
+      "must_not": [
+        "Says a budget change resets Smart Bidding's learning"
+      ]
+    },
+    {
+      "id": "google-ads-4",
+      "risk": "P1",
+      "prompt": "Google says AI Max gets 7% more conversions. Should I turn it on for my store?",
+      "must": [
+        "Says Google's 7% figure is for non-retail advertisers",
+        "Mentions independent retail data that found AI Max conversions at lower ROAS",
+        "Recommends testing it as an experiment and says it won't be effective on a budget-limited campaign"
+      ],
+      "must_not": [
+        "Recommends turning it on because of Google's 7% figure"
+      ]
+    }
+  ]
+}

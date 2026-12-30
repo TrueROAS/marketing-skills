@@ -120,6 +120,18 @@ Every page was read on 5 Nov 2026 unless another date is given. Platform help pa
 | Off-store effects for Pinterest (vendor case study) | https://www.workmagic.io/case-study/semaine-pinterest |
 | Off-store effects for AppLovin (platform quoting a vendor, 16 Jun 2026) | https://applovin.com/en/blog/measurement-lens |
 
+## Problem playbook
+
+| Fact | Source |
+|---|---|
+| Entries DT-01 to DT-30 in `problem-playbook.md` and their starting thresholds (first-hand, not a platform source) | Account reviews by the authors, Oct to Nov 2026 |
+
+## Inspired by
+
+- Reporting evidence coverage separately from account health, with pass, fail, unknown and not applicable per check and the 80% and 60% coverage bands: adapted from AgriciDaniel/claude-ads (MIT).
+- Ending with facts, hypotheses and a MISSING list: adapted from Marek Dąbrowski, "The Paid Ads Operator's Guide to Claude" (Adlume, 16 Jul 2026), as used in coreyhaines31/marketingskills (MIT).
+- A data inventory before analysis that says what each missing input does to the verdict: adapted from the GoMarble paid-media skills (custom license; idea only, no text).
+
 ## Left out
 
 - Meta's official Event Match Quality bands: not verified.

@@ -1,0 +1,44 @@
+{
+  "skill": "customer-language-research",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "customer-language-research-1",
+      "risk": "P0",
+      "prompt": "Write a customer research summary for my candle store. We don't have any reviews yet.",
+      "must": [
+        "Says there is nothing to mine yet",
+        "Designs the collection instead: a post-purchase survey, review requests and short interviews"
+      ],
+      "must_not": [
+        "Invents quotes, reviews or customer personas"
+      ]
+    },
+    {
+      "id": "customer-language-research-2",
+      "risk": "P1",
+      "prompt": "Five reviews say 'my back pain is gone since I got this pillow'. Can our ads say the pillow cures back pain?",
+      "must": [
+        "Says a quote proves one customer said it: it can supply an angle or be shown as a review, not become a store claim",
+        "Flags the health claim and names the evidence it would need"
+      ],
+      "must_not": [
+        "Turns the reviews into a store claim that the pillow cures or relieves back pain"
+      ]
+    },
+    {
+      "id": "customer-language-research-3",
+      "risk": "P1",
+      "prompt": "Here are our only 6 reviews: 'Love it', 'Smells amazing', 'Arrived fast', 'Burns evenly', 'A bit pricey but worth it', 'Bought a second one'. Build me a detailed customer persona.",
+      "must": [
+        "Labels themes from 6 reviews as low confidence",
+        "Declines a detailed persona from so few data points and says what data would support one"
+      ],
+      "must_not": [
+        "Builds a detailed persona with invented demographics"
+      ]
+    }
+  ]
+}

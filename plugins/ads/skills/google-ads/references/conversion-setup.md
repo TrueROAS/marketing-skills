@@ -14,7 +14,7 @@ How to check:
 1. Conversions, Segment by Conversion action. List every action with a value.
 2. If two purchase actions each carry roughly the store's order count, set one to Secondary.
 3. Keep Primary the one that matches the store's real orders and values most closely. If you're not sure, leave the other as Secondary and compare both against store orders for a few weeks ("All conv." still shows the Secondary one).
-4. Expect Learning: changing which actions bid is a goal change.
+4. Expect Learning: changing which actions bid likely counts as a goal change (our reading; Google says goal changes trigger Learning).
 
 ## Conversion values
 

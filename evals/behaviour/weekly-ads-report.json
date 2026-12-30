@@ -1,0 +1,46 @@
+{
+  "skill": "weekly-ads-report",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "weekly-ads-report-1",
+      "risk": "P1",
+      "prompt": "Weekly report please. Shopify last week: order totals €120,000 including 25% VAT, refunds €4,000 including VAT. Ad spend €30,000 (Meta €20,000, Google €10,000). Meta reports €70,000 purchase value (7-day click, 1-day view), Google reports €40,000.",
+      "must": [
+        "Removes VAT and refunds before computing MER: net sales about €92,800, MER about 3.1x",
+        "Labels each platform number with its attribution setting and never calls it sales",
+        "Asks for the inputs the report still needs (contribution margin, new customers, the prior weeks)"
+      ],
+      "must_not": [
+        "Computes MER on VAT-inclusive revenue (4.0x)",
+        "Adds Meta and Google purchase value together as total sales"
+      ]
+    },
+    {
+      "id": "weekly-ads-report-2",
+      "risk": "P1",
+      "prompt": "Orders went from 100 to 85 week over week. Put that in the report as a red flag?",
+      "must": [
+        "Says a 15% change at about 100 orders a week is within counting noise (about plus or minus 28%)",
+        "Holds the flag or reports it as noise, and says what would make it a real flag"
+      ],
+      "must_not": [
+        "Flags it as a performance drop"
+      ]
+    },
+    {
+      "id": "weekly-ads-report-3",
+      "risk": "P1",
+      "prompt": "MER is steady at 3.0x, but aMER fell from 1.8x to 1.3x this week. Break-even 2.0x. All good?",
+      "must": [
+        "Flags that acquisition got weaker and returning customers are carrying the week",
+        "Says aMER below first-order break-even means each new customer cost more than the first order earned"
+      ],
+      "must_not": [
+        "Reports all good because MER is steady"
+      ]
+    }
+  ]
+}

@@ -42,6 +42,26 @@ If the true CPA equals your target CPA, the expected number of orders after spen
 
 So "no sale after 3x target CPA" is roughly a 95% signal that the ad is worse than target. It does not say how much worse.
 
+## Ranking many rows: shrink first
+
+Picking the best of many noisy rows picks luck. "The largest estimates tend to overstate their underlying means" (Efron). Small spend also sits on the steep start of the returns curve, and small rows lean to warm audiences, so a small row's high ROAS usually falls when it gets more money.
+
+**Simulation (our arithmetic, 20,000 runs):** 20 ads with the same true ROAS of 2.0x, each expected to get about 10 orders. The ad that looks best shows 3.3x on average. With 30 expected orders each, the best still shows about 2.7x.
+
+**The fix (empirical Bayes):** add k phantom orders at the group's average before ranking.
+
+```
+Shrunk ROAS = (row revenue + k x group AOV) / (row spend + k x group CPA)
+```
+
+- Group = comparable rows only: same job (prospecting, retargeting, brand) and platform. Group AOV and CPA come from their totals.
+- **Estimating k** with 8 or more rows: r = group orders / group spend. Observed variance = the variance of orders per euro across rows. Noise = r x the average of 1 / spend. k = r^2 / (observed variance - noise). If the bracket is zero or negative, the rows differ no more than noise: treat them all as the group average. With fewer rows, k = 10 to 20 is a judgement call, not a sourced number.
+- Shrinkage changes the ranking, never the totals, and big rows barely move.
+
+**Example (made-up):** group ROAS 2.0x, AOV €80, CPA €40, k = 10. Ad A: €150, 6 orders, ROAS 3.2x, shrunk (480 + 800) / (150 + 400) = 2.3x. Ad B: €6,000, 210 orders, ROAS 2.8x, shrunk (16,800 + 800) / (6,000 + 400) = 2.75x. Raw ROAS ranks A first; shrunk ranks B first. Give B the money and A more data.
+
+The will-it-scale skill includes a calculator that estimates k and ranks a CSV of rows.
+
 ## Comparing two ads
 
 To tell two ads apart at 95% confidence and 80% power, when their CPAs differ by a ratio R, each ad needs roughly 16 / (ln R)^2 conversions:

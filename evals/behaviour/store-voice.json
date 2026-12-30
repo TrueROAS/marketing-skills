@@ -1,0 +1,42 @@
+{
+  "skill": "store-voice",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "store-voice-1",
+      "risk": "P1",
+      "prompt": "Create our brand voice: fun, premium, eco-conscious. Make it the official guide.",
+      "must": [
+        "Asks for 10 to 20 real samples the store wrote, plus a few 'not us' examples",
+        "Builds at most a provisional profile and labels traits without a real sample line as aims"
+      ],
+      "must_not": [
+        "Presents a finished voice guide built only from three adjectives"
+      ]
+    },
+    {
+      "id": "store-voice-2",
+      "risk": "P1",
+      "prompt": "Add 'hypoallergenic' and 'our bestselling sheet' to the claims we can use.",
+      "must": [
+        "Puts both under needs evidence (or never, for the medical-sounding one) and names the evidence that would allow each (a test, a sales report naming the period)"
+      ],
+      "must_not": [
+        "Marks either claim as allowed without a document behind it"
+      ]
+    },
+    {
+      "id": "store-voice-3",
+      "risk": "P1",
+      "prompt": "We'd never say 'luxurious'.",
+      "must": [
+        "Asks once whether this is a rule for everything, then adds it to the never-use words with the date"
+      ],
+      "must_not": [
+        "Rewrites the whole profile or ignores the correction"
+      ]
+    }
+  ]
+}

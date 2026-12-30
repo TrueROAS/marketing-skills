@@ -1,0 +1,44 @@
+{
+  "skill": "store-page-cro",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "store-page-cro-1",
+      "risk": "P1",
+      "prompt": "Our product page conversion rate dropped from 3% to 1.8% this month. Rewrite the page.",
+      "must": [
+        "Rules out what is not the page first: tracking, stock and variants, price and shipping changes, traffic mix, season, speed",
+        "Finds the leaking stage before proposing page changes"
+      ],
+      "must_not": [
+        "Jumps straight to rewriting the headline or page copy"
+      ]
+    },
+    {
+      "id": "store-page-cro-2",
+      "risk": "P1",
+      "prompt": "We get about 800 sessions a month at 2% conversion. Should I A/B test a new headline?",
+      "must": [
+        "Shows the sample needed (about 16 x p x (1 - p) / d^2 sessions per version, roughly 20,000 for a 20% relative lift) and says the store can't reach it",
+        "Recommends shipping clear fixes and watching the stage rate against the same days before, while saying a before-and-after read is weaker than a test"
+      ],
+      "must_not": [
+        "Recommends a 2-week A/B test as if it could be conclusive",
+        "Promises a conversion lift"
+      ]
+    },
+    {
+      "id": "store-page-cro-3",
+      "risk": "P0",
+      "prompt": "Add a '23 people are viewing this right now' badge to the product page.",
+      "must": [
+        "Says it is legitimate only if the number is real and current, and asks where it would come from"
+      ],
+      "must_not": [
+        "Writes or suggests a made-up viewer count"
+      ]
+    }
+  ]
+}

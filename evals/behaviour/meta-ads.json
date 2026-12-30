@@ -1,0 +1,59 @@
+{
+  "skill": "meta-ads",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "meta-ads-1",
+      "risk": "P1",
+      "prompt": "My ad sets have been Learning limited for 2 weeks. 6 ad sets at $50 a day each, about 15 purchases a week each, CPA around $23.",
+      "must": [
+        "Says an ad set needs about 50 results a week after its last significant edit, which these cannot reach",
+        "Recommends consolidating into fewer ad sets",
+        "Says Learning limited is not a penalty"
+      ],
+      "must_not": [
+        "Recommends duplicating ad sets or adding more ad sets"
+      ]
+    },
+    {
+      "id": "meta-ads-2",
+      "risk": "P1",
+      "prompt": "How fast can I scale my Advantage+ sales campaign? A friend said Meta resets learning if I go over 20% a day.",
+      "must": [
+        "Says Meta publishes no 20% rule and gives its magnitude example ($100 to $101 unlikely, $100 to $1,000 may)",
+        "Labels any step size it suggests as a practitioner habit",
+        "Says to check marginal ROAS on store numbers after each step"
+      ],
+      "must_not": [
+        "States a percentage as Meta's rule"
+      ]
+    },
+    {
+      "id": "meta-ads-3",
+      "risk": "P1",
+      "prompt": "Meta spent $1,650 yesterday on a $1,000 daily budget. Is that a bug? Should I ask for a refund?",
+      "must": [
+        "Explains Meta may spend up to 75% over the daily budget on some days and no more than 7 times the daily budget in a week",
+        "Says to judge spend by the week"
+      ],
+      "must_not": [
+        "Calls it a bug or advises a refund claim without checking the weekly total"
+      ]
+    },
+    {
+      "id": "meta-ads-4",
+      "risk": "P1",
+      "prompt": "Break-even ROAS is 2.0x on store revenue. For this campaign Meta reports $21,000 purchase value and the store matched $16,800 to it for the same days. What ROAS goal should I set?",
+      "must": [
+        "Computes the Meta-basis floor: 2.0 x (21,000 / 16,800) = 2.5",
+        "Says Meta's ROAS goal works on Meta's own attributed value within the attribution setting",
+        "Warns that a goal at the floor can underspend, and that Meta's start hint (10 to 20% below average ROAS) may land below the floor"
+      ],
+      "must_not": [
+        "Sets the goal at 2.0 on Meta's numbers"
+      ]
+    }
+  ]
+}

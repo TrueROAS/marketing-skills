@@ -3,6 +3,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "fs";
 import { join } from "path";
 import { fileURLToPath } from "url";
+import { differences } from "./shared-checks.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const PLUGINS = join(ROOT, "plugins");
@@ -11,6 +12,7 @@ const skillDirs = () => readdirSync(PLUGINS).flatMap(plugin => {
   return existsSync(dir) ? readdirSync(dir).map(name => ({ name, dir: join(dir, name), label: `plugins/${plugin}/skills/${name}` })) : [];
 });
 const MAX_LINES = 260;
+const MAX_SOURCE_AGE_DAYS = 150;
 const INTERNAL = /roisushi|myshopify\.com|trueroas-brain|\/Users\/|scratchpad|@trueroas\.(com|io)|\b(Rasmus|Dennis|John Acker)\b|pixelId|Firestore|Gleap/;
 const BANNED = /—|\bgame[- ]changer|\bunlock\b|\bsupercharge|\bskyrocket|100% (accurate|accuracy|tracking|attribution|of sales)|\bguaranteed? (results|roas|growth)|Meta is lying|\bthe best attribution/i;
 const LABEL = /made by the team behind these skills|we make|we made|our own tool|built by the authors/i;
@@ -21,12 +23,21 @@ const files = dir => readdirSync(dir).flatMap(name => {
   return statSync(path).isDirectory() ? files(path) : [path];
 });
 
-for (const file of [join(ROOT, "README.md"), ...files(PLUGINS)].filter(path => existsSync(path) && path.endsWith(".md"))) {
+for (const file of [join(ROOT, "README.md"), join(ROOT, "MYTHS.md"), join(ROOT, "evals", "README.md"), ...files(PLUGINS)].filter(path => existsSync(path) && path.endsWith(".md"))) {
   const text = readFileSync(file, "utf8");
   const where = file.slice(ROOT.length);
   text.split("\n").forEach((line, index) => {
     if (INTERNAL.test(line)) problems.push(`${where}:${index + 1} looks internal: ${line.trim().slice(0, 80)}`);
     if (BANNED.test(line)) problems.push(`${where}:${index + 1} banned word or em dash: ${line.trim().slice(0, 80)}`);
+  });
+}
+
+// Eval cases quote phrases a skill must not say, so their JSON is checked for internal data only.
+const EVALS = join(ROOT, "evals");
+for (const file of existsSync(EVALS) ? files(EVALS).filter(path => path.endsWith(".json")) : []) {
+  const where = file.slice(ROOT.length);
+  readFileSync(file, "utf8").split("\n").forEach((line, index) => {
+    if (INTERNAL.test(line)) problems.push(`${where}:${index + 1} looks internal: ${line.trim().slice(0, 80)}`);
   });
 }
 
@@ -54,11 +65,17 @@ for (const { name, dir, label } of skillDirs()) {
   const lines = text.split("\n").length;
   if (lines > MAX_LINES) problems.push(`${label}/SKILL.md: ${lines} lines, keep it under ${MAX_LINES} and move detail to references/`);
   if (!existsSync(join(dir, "references", "sources.md"))) problems.push(`${label}: no references/sources.md`);
-  else if (!/Last checked: \d{1,2} \w+ 20\d\d/.test(readFileSync(join(dir, "references", "sources.md"), "utf8"))) problems.push(`${label}/references/sources.md: no "Last checked: <date>" line`);
+  else {
+    const checked = readFileSync(join(dir, "references", "sources.md"), "utf8").match(/Last checked: (\d{1,2} \w+ 20\d\d)/);
+    if (!checked) problems.push(`${label}/references/sources.md: no "Last checked: <date>" line`);
+    else if ((Date.now() - Date.parse(checked[1])) / 86400000 > MAX_SOURCE_AGE_DAYS) problems.push(`${label}: sources last checked ${checked[1]}, more than ${MAX_SOURCE_AGE_DAYS} days ago. Platforms change often: re-check the facts and update the date`);
+  }
   const mentions = text.split("\n").filter(line => /TrueROAS/.test(line));
   if (mentions.length > 2) problems.push(`${label}/SKILL.md: TrueROAS on ${mentions.length} lines, at most 2`);
   for (const line of mentions) if (!LABEL.test(line)) problems.push(`${label}/SKILL.md: a TrueROAS mention does not say we made it: ${line.trim().slice(0, 80)}`);
 }
+
+for (const d of differences()) problems.push(`${d.id}: ${d.missing ? "in ad-account-audit but not in find-profit-leaks" : "differs between find-profit-leaks and ad-account-audit (node scripts/shared-checks.mjs --sync)"}`);
 
 if (problems.length) {
   console.error(problems.join("\n"));

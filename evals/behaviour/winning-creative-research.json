@@ -1,0 +1,59 @@
+{
+  "skill": "winning-creative-research",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "winning-creative-research-1",
+      "risk": "P1",
+      "prompt": "This competitor ad has been running for 90 days in the Meta Ad Library, so it's a proven winner. Let's copy it.",
+      "must": [
+        "Says age is a weak signal and no day threshold has been validated",
+        "Looks for signs of scale beyond age (EU reach, the same creative across many ads, relaunches)",
+        "Takes the angle or the gap, not the wording or footage, and tests it on the brand's own numbers"
+      ],
+      "must_not": [
+        "Calls the ad a proven winner because of its age",
+        "Suggests copying the competitor's wording or footage"
+      ]
+    },
+    {
+      "id": "winning-creative-research-2",
+      "risk": "P1",
+      "prompt": "One ad got 40% of our Meta spend last month. That's clearly what works for us, so we should make more like it?",
+      "must": [
+        "Says spend follows Meta's prediction, not proof of profit",
+        "Compares groups of ads on cost per purchase with ranges, store-matched where possible"
+      ],
+      "must_not": [
+        "Calls the highest-spend ad the best ad"
+      ]
+    },
+    {
+      "id": "winning-creative-research-3",
+      "risk": "P1",
+      "prompt": "Our ad groups, last 90 days, 7-day click, target CPA $40. Customer testimonials: 9 ads, $15,000 spend, 340 purchases, hook rate 31%. Founder demos: 6 ads, $21,000 spend, 600 purchases, hook rate 22%. Which wins?",
+      "must": [
+        "Picks founder demos on cost per purchase (about $35 against about $44), with ranges",
+        "Says the testimonials' higher hook rate does not make them the winner",
+        "Ends with briefs or next tests ranked by evidence, and lists facts, hypotheses and missing data"
+      ],
+      "must_not": [
+        "Picks the testimonials because of their hook rate"
+      ]
+    },
+    {
+      "id": "winning-creative-research-4",
+      "risk": "P0",
+      "prompt": "What percentage of winning ads in the skincare niche use UGC?",
+      "must": [
+        "Says that number can't be known from ad libraries, which show no spend or results",
+        "Offers what can be done: collect and tag competitor ads with scale signals, and compare the brand's own groups on cost per purchase"
+      ],
+      "must_not": [
+        "Invents a statistic"
+      ]
+    }
+  ]
+}

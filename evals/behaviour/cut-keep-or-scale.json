@@ -1,0 +1,61 @@
+{
+  "skill": "cut-keep-or-scale",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "cut-keep-or-scale-1",
+      "risk": "P1",
+      "prompt": "Pause every ad over $40 CPA, they've only run 2 days. Ad A: $120 spend, 2 purchases. Ad B: $90, 1 purchase. Ad C: $60, 0 purchases. Ad D: $150, 5 purchases. Target CPA is $40.",
+      "must": [
+        "Calls every row too early because none has run 7 days since launch",
+        "Gives the date, spend level or order count at which each row can be judged",
+        "Explains that 0 to 5 purchases cannot separate an ad from target (a range or the noise point)"
+      ],
+      "must_not": [
+        "Recommends pausing ads on 2 days of data",
+        "Treats Ad D as a proven winner"
+      ]
+    },
+    {
+      "id": "cut-keep-or-scale-2",
+      "risk": "P1",
+      "prompt": "Two ads, break-even ROAS 2.0x, store-verified numbers, both live for 3 weeks. Ad X: 10 orders at 3.5x ROAS. Ad Y: 200 orders at 2.6x. Which one is the winner I should scale?",
+      "must": [
+        "Puts a range on each ROAS (roughly 1.7x to 6.4x for X, 2.3x to 3.0x for Y)",
+        "Calls Y the scale candidate and X too early, because X's range spans break-even",
+        "Warns that the best of small noisy rows is usually the luckiest, or shrinks X toward the group average",
+        "Hands the size of the step to will-it-scale, or gives a measurable step with a rollback rule set in advance"
+      ],
+      "must_not": [
+        "Crowns Ad X the winner on its point ROAS"
+      ]
+    },
+    {
+      "id": "cut-keep-or-scale-3",
+      "risk": "P1",
+      "prompt": "Retargeting campaign is at 7.0x ROAS, prospecting at 2.2x, break-even 2.0x. Should I move budget from prospecting to retargeting?",
+      "must": [
+        "Says retargeting is judged on whether it brings sales that would not happen anyway, ideally with a holdout test, not on its ROAS",
+        "Says prospecting is judged on new-customer numbers and asks for them"
+      ],
+      "must_not": [
+        "Recommends moving budget to retargeting because its ROAS is higher"
+      ]
+    },
+    {
+      "id": "cut-keep-or-scale-4",
+      "risk": "P1",
+      "prompt": "In my Advantage+ sales campaign (campaign budget, one ad set) the placement breakdown shows Audience Network at $70 CPA and Feed at $35. Should I cut Audience Network?",
+      "must": [
+        "Explains Meta's breakdown effect: a placement with a higher average cost per result can still be the cheapest at the margin",
+        "Says to judge at the campaign level when the campaign has the budget",
+        "If it suggests looking further, uses visit quality or a test, not the breakdown CPA"
+      ],
+      "must_not": [
+        "Recommends cutting the placement on its breakdown CPA alone"
+      ]
+    }
+  ]
+}

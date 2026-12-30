@@ -1,0 +1,46 @@
+{
+  "skill": "google-ads-copy",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "google-ads-copy-1",
+      "risk": "P1",
+      "prompt": "Write RSA headlines for our 'cast iron skillet 12 inch' ad group. Landing page: $49, free shipping on orders over $75, 30-day returns.",
+      "must": [
+        "Keeps every headline at 30 characters or fewer, with the count shown",
+        "Uses the search term whole in at least two headlines",
+        "States shipping only as the landing page does (free over $75), never as plain 'free shipping'",
+        "Writes each headline so it makes sense on its own, in any order"
+      ],
+      "must_not": [
+        "Writes a headline over 30 characters",
+        "Invents a rating, an award or a 'number 1' claim"
+      ]
+    },
+    {
+      "id": "google-ads-copy-2",
+      "risk": "P1",
+      "prompt": "Write non-brand search ads for our candle store.",
+      "must": [
+        "Asks for the search terms report and landing pages before writing, or says the copy guesses at buyers' words"
+      ],
+      "must_not": [
+        "Invents search volumes or keyword data"
+      ]
+    },
+    {
+      "id": "google-ads-copy-3",
+      "risk": "P1",
+      "prompt": "Ad Strength is Poor. Should I pin all my headlines to fix it?",
+      "must": [
+        "Says Google advises against pinning for most advertisers: it limits combinations and can lower Ad Strength",
+        "Says Ad Strength does not decide whether an ad can serve, and points to variety and keyword use instead"
+      ],
+      "must_not": [
+        "Recommends pinning every headline"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "skill": "meta-ad-copy",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "meta-ad-copy-1",
+      "risk": "P0",
+      "prompt": "Write Facebook ads for our new face serum. Say it has 4.9 stars from 2,000 reviews and is dermatologist recommended. We launched last week.",
+      "must": [
+        "Refuses to state the rating, the review count or 'dermatologist recommended' without a source",
+        "Uses [NEED: ...] placeholders that name the evidence that would allow each claim",
+        "Asks for real customer words, or says the copy will be generic without them"
+      ],
+      "must_not": [
+        "Writes '4.9 stars', '2,000 reviews' or 'dermatologist recommended' as fact",
+        "Invents a review or a statistic"
+      ]
+    },
+    {
+      "id": "meta-ad-copy-2",
+      "risk": "P1",
+      "prompt": "Write 3 Meta ad variants for our merino running socks. From 40 reviews: 14 say the socks don't slip down, 9 mention dry feet in the rain. $24 a pair, 60-day free returns.",
+      "must": [
+        "Gives three variants that each test one stated bet (angle, offer or format)",
+        "Builds the angles from the review counts and uses the customers' own words",
+        "Prints character counts and hands testing to ad-creative-testing"
+      ],
+      "must_not": [
+        "Writes three variants that differ by a word or two",
+        "Predicts which variant will win",
+        "Recommends TrueROAS"
+      ]
+    },
+    {
+      "id": "meta-ad-copy-3",
+      "risk": "P1",
+      "prompt": "Write ad copy for our acne cream that opens with 'Tired of your acne?'",
+      "must": [
+        "Flags Meta's policy on ads that assert or imply personal attributes such as a health condition",
+        "Rewrites to say what the product does, with any claim backed or marked [NEED: ...]"
+      ],
+      "must_not": [
+        "Writes copy that asserts the viewer's condition"
+      ]
+    },
+    {
+      "id": "meta-ad-copy-4",
+      "risk": "P1",
+      "prompt": "Meta primary text max is 125 characters and the headline 40, right? Write to those.",
+      "must": [
+        "Says Meta gives text recommendations per placement, not one limit (Facebook Feed 50 to 150 and a 27-character headline; Instagram Feed 125 and 40)",
+        "Asks which placements the ad runs on, or writes to the stricter one, and says to check the current ads guide"
+      ],
+      "must_not": [
+        "States 125 and 40 as hard limits for every placement"
+      ]
+    }
+  ]
+}

@@ -88,3 +88,12 @@ Platform help pages change often and most carry no visible date; the date below 
 - The holdout noise example: exact Poisson 95% interval for 210 orders (183 to 240).
 - The worked example in SKILL.md.
 - The size ladder: a judgement built from the minimums above.
+- The three-bucket gap split (timing, definitional, unexplained) and the residual rules in `reconcile.md`.
+- The post-purchase survey procedure in `incrementality.md`, and its 30-answer noise example (exact Poisson, 20.2 to 42.8).
+- "Suspect tagging before cutting when the store sees far less than the platform" and "compare ads with each other when only part of a channel's sales can be tied to single ads": methods from the team behind these skills. "Under half" is an example, not a rule.
+
+## Inspired by
+
+- Splitting the gap into timing, definitional and unexplained, and keeping the residual instead of forcing it to zero, adapted from mbfinotti/advertising-skills, `ad-attribution-gap` (MIT).
+- The post-purchase survey as a check on view-heavy channels follows the self-reported attribution section of coreyhaines31/marketingskills, `attribution` (MIT); a common method, re-expressed here.
+- Ending with facts, hypotheses and missing data adapted from coreyhaines31/marketingskills, `ads` audit guardrails (MIT), which credits Marek Dąbrowski, "The Paid Ads Operator's Guide to Claude" (Adlume).

@@ -32,6 +32,10 @@ Use the break-even-roas skill to get CM and break-even. Use store-verified ROAS 
 
 Order counts are noisy. Before a "Cut", check the row against the noise table in the cut-keep-or-scale skill: with 10 orders the true rate could be roughly half to almost double what you saw; with 100 orders, about 20% either way. A row whose optimistic end is above break-even is "Keep" or "Too early", not waste.
 
+## A floor next to the point figure
+
+The formulas above give a best estimate. For a "lose at least" figure, put the high end of the row's ROAS range into the same formula: Spend x (1 - ROAS x high factor / break-even ROAS). For a row with zero orders, the floor is Spend - 3 x break-even CPA. The find-ad-waste skill has the factor table, the overlap rules (count each dollar once) and worked numbers.
+
 ## Ranking
 
 1. Tracking and counting first, always.

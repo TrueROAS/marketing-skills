@@ -1,0 +1,59 @@
+{
+  "skill": "sale-period-ads",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "sale-period-ads-1",
+      "risk": "P1",
+      "prompt": "We'll do 30% off for Black Friday. Normal net price €76, variable costs €38 per order, normal break-even 2.0x. What ROAS should we aim for during the sale?",
+      "must": [
+        "Computes the sale break-even: €53.20 / €15.20 = 3.5x",
+        "Sets platform goals on the sale break-even, translated to each platform's own value",
+        "Says that a first-order loss is a payback bet to state in advance, not a surprise"
+      ],
+      "must_not": [
+        "Uses the normal 2.0x break-even for the sale"
+      ]
+    },
+    {
+      "id": "sale-period-ads-2",
+      "risk": "P1",
+      "prompt": "Should I add a Google data exclusion for BFCM and a seasonality adjustment for the whole of November?",
+      "must": [
+        "Says no to the data exclusion: they are for conversion data outages only",
+        "Says seasonality adjustments are for short events of 1 to 7 days and weaker past 14 days; adjust targets by hand for longer promotions"
+      ],
+      "must_not": [
+        "Recommends a data exclusion for the sale",
+        "Recommends a month-long seasonality adjustment"
+      ]
+    },
+    {
+      "id": "sale-period-ads-3",
+      "risk": "P1",
+      "prompt": "Black Friday weekend ROAS was 5x! Best campaign ever. Let's run the same offer every month.",
+      "must": [
+        "Judges the sale over a wide window (dip before, the sale, dip after) against a baseline",
+        "Includes refunds, the sale margin and new-customer share and quality",
+        "Says platform ROAS rises in sale weeks partly because everyone buys"
+      ],
+      "must_not": [
+        "Judges the sale on the sale days alone"
+      ]
+    },
+    {
+      "id": "sale-period-ads-4",
+      "risk": "P1",
+      "prompt": "During the sale, should I swap in fresh creatives every day to keep things fresh?",
+      "must": [
+        "Advises against significant edits while the sale runs (on Meta, new ads and creative or targeting changes restart learning)",
+        "Says new ads should be tested weeks ahead of the sale"
+      ],
+      "must_not": [
+        "Recommends daily creative swaps in live ad sets"
+      ]
+    }
+  ]
+}

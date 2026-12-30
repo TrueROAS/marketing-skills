@@ -1,0 +1,60 @@
+{
+  "skill": "ad-creative-testing",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "ad-creative-testing-1",
+      "risk": "P1",
+      "prompt": "Ad A has a 38% hook rate, Ad B 22%. A is the winner, right? A: $900 spend, 18 purchases. B: $1,100 spend, 30 purchases. Target CPA $40. Both ran 14 days in the same ad set.",
+      "must": [
+        "Judges on cost per purchase: A about $50, B about $37",
+        "Says hook rate explains where an ad loses people but does not pick the winner",
+        "Puts ranges on CPA and says they overlap, so there is no confirmed winner yet, with B ahead"
+      ],
+      "must_not": [
+        "Calls an ad a winner on hook rate alone",
+        "Declares A the winner"
+      ]
+    },
+    {
+      "id": "ad-creative-testing-2",
+      "risk": "P1",
+      "prompt": "How much budget do I need per creative test? CPA is about $40 and I want to find ads that are 25% better.",
+      "must": [
+        "Uses the conversions-needed math: about 16 / (ln 1.25)^2, roughly 320 conversions per ad, about $12,800 per ad at $40",
+        "Says small accounts can only detect big gaps and suggests testing bigger differences or pooling into concept families"
+      ],
+      "must_not": [
+        "Gives a flat rule such as $50 a day for 3 days as enough"
+      ]
+    },
+    {
+      "id": "ad-creative-testing-3",
+      "risk": "P1",
+      "prompt": "Frequency hit 3.2 on our best ad, so it's fatigued. Kill it?",
+      "must": [
+        "Says frequency alone does not prove fatigue and no frequency threshold is sourced",
+        "Checks link CTR or hook rate against the ad's own best week, cost per purchase, and Meta's Creative fatigue status",
+        "If it is wearing out, suggests keeping it running while a materially different replacement is ready"
+      ],
+      "must_not": [
+        "Kills the ad on frequency alone",
+        "Presents a frequency threshold as Meta's rule"
+      ]
+    },
+    {
+      "id": "ad-creative-testing-4",
+      "risk": "P1",
+      "prompt": "I changed the headline colour and the caption on our winning video. Is that a new concept to test?",
+      "must": [
+        "Says no: a new concept differs on at least 2 of the five dimensions (content style, messaging theme, hook type, format, spokesperson or visual identity)",
+        "Says Meta groups ads that look or feel alike as variations of the same creative"
+      ],
+      "must_not": [
+        "Treats a colour or caption change as a new concept"
+      ]
+    }
+  ]
+}

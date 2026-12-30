@@ -54,9 +54,12 @@ Platform help pages change often and most carry no visible date; the date below 
 |---|---|---|
 | TikTok learning about 25 results or 7 days (June 2026); older material says 50 | https://ads.tiktok.com/help/article/learning-phase ; https://ads.tiktok.com/business/library/Web_Auction_Best_Practices_Guide.pdf (search excerpt) | 5 Nov 2026 |
 | TikTok budget: every two days, +40% in learning, +30% after | https://ads.tiktok.com/resources/help/article/budget (July 2026) | 5 Nov 2026 |
+| TikTok budget scheduling: significant budget changes may still restart learning | https://ads.tiktok.com/help/article/about-budget-scheduling (May 2026) | 5 Nov 2026 |
 | TikTok GMV Max: 3 days per ROI setting | https://ads.tiktok.com/help/article/best-practices-for-product-gmv-max (June 2026) | 5 Nov 2026 |
 | TikTok lift arrives late (68% extra in post-treatment window), part lands on Amazon and retail | Haus, 4 Dec 2025, https://www.haus.io/blog/the-tiktok-report (vendor research) | 5 Nov 2026 |
 | Pinterest learning, Performance+ scaling 20-30%, evaluate weekly or monthly | https://help.pinterest.com/en/business/article/learning-mode ; https://help.pinterest.com/en/business/article/pinterest-performance-plus | 5 Nov 2026 |
+| TikTok: keep budget changes "within the 50% range" after learning | https://ads.tiktok.com/help/article/budget-best-practices (Aug 2026) | 5 Nov 2026 |
+| Snapchat: no changes for the first 4 days (e-commerce guide) | https://forbusiness.snapchat.com/setting-up-conversion-campaigns | 5 Nov 2026 |
 | Snapchat: avoid edits in the first 1 to 4 days | https://forbusiness.snapchat.com/advertising/objectives (search excerpt: unverified) | 5 Nov 2026 |
 | Reddit learning and what restarts it | https://business.reddithelp.com/articles/Knowledge/learning-phase | 5 Nov 2026 |
 | Microsoft learning periods | https://learn.microsoft.com/en-us/answers/questions/2289977/when-i-can-use-maximize-conversion-bid-strategy (23 Oct 2023); Microsoft Advertising blog, 7 May 2026, https://about.ads.microsoft.com/en/blog/post/may-2026/providing-more-transparency-for-your-performance-max-campaigns | 5 Nov 2026 |
@@ -68,6 +71,9 @@ Platform help pages change often and most carry no visible date; the date below 
 | eBay brand keyword ads: no measurable short-term benefit; traffic moved to organic | Blake, Nosko, Tadelis, Econometrica 83(1), 2015, https://www.nber.org/papers/w20171 | 5 Nov 2026 |
 | 25 retail experiments: median 95% interval on ROI over 100 percentage points wide | Lewis and Rao, QJE 130(4), 2015, https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html | 5 Nov 2026 |
 | Peeking: 26.1% false-positive rate, more than five times the nominal 5% | Evan Miller, 18 Apr 2010, https://www.evanmiller.org/how-not-to-run-an-ab-test.html | 5 Nov 2026 |
+| "The largest estimates tend to overstate their underlying means"; empirical Bayes shrinkage | Efron, "Tweedie's Formula and Selection Bias", JASA 106(496), 2011, https://doi.org/10.1198/jasa.2011.tm11181 (search excerpt); Robinson, "Understanding empirical Bayes estimation", 2015, https://www.r-bloggers.com/2015/09/understanding-empirical-bayes-estimation-using-baseball-statistics/ (search excerpt) | 5 Nov 2026 |
+| Exaggerated effects under low power (winner's curse) | Gelman and Carlin, 2014, https://sites.stat.columbia.edu/gelman/research/published/PPS551642_REV2.pdf | 5 Nov 2026 |
+| Small rows skew to warm audiences, where selection bias is worst (remarketing, paid search) | Chan and Perry, Google, 2017, https://research.google/pubs/challenges-and-opportunities-in-media-mix-modeling/ | 5 Nov 2026 |
 
 ## Arithmetic done for this skill
 
@@ -75,4 +81,12 @@ Platform help pages change often and most carry no visible date; the date below 
 - Chance of zero orders = e^-k at k times target CPA.
 - Conversions needed to tell two CPAs apart: about 16 / (ln R)^2 per ad, from the normal approximation to the log rate ratio at 95% confidence and 80% power.
 - The verdict order in Step 6 is this skill's synthesis of the rules above, not a platform rule.
-- The worked examples, including the marginal ROAS example.
+- Winner's curse simulation: 20,000 runs, Poisson orders, identical true ROAS 2.0x.
+- Shrinkage (Poisson-Gamma form) and the method-of-moments estimate of k; k = 10 to 20 without enough rows is a judgement call.
+- The range on marginal ROAS: revenue variance per window = R^2 x (1 + c^2) / n, combined for the two windows.
+- The worked examples, including the marginal ROAS example and its range.
+
+## Inspired by
+
+- Step 0 data inventory: idea from GoMarble's paid-media skills (custom license, idea only), https://github.com/gomarble-ai/gomarble-ai-paid-media-claude-skills
+- Ending with facts, hypotheses and missing data: adapted from Marek Dąbrowski, "The Paid Ads Operator's Guide to Claude" (Adlume, 16 Jul 2026), as used in coreyhaines31/marketingskills (MIT), https://github.com/coreyhaines31/marketingskills

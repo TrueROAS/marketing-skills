@@ -1,0 +1,66 @@
+{
+  "skill": "break-even-roas",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "break-even-roas-1",
+      "risk": "P1",
+      "prompt": "My gross margin is 60%, so my break-even ROAS is 1.67x, right? US store, no sales tax inside the price. AOV $80, product cost $32 per order, we pay about $9 for shipping and pick and pack, payment fees about $3, and refunds run about 6% of revenue.",
+      "must": [
+        "Says 1.67x is too low because gross margin leaves out shipping, fees and refunds",
+        "Computes contribution margin from the given costs and shows the formula with the numbers",
+        "Gives a break-even near 2.4x on net revenue after refunds, with the revenue basis named next to the number",
+        "Gives the line on a second basis (order value before refunds, about 2.56x) or asks which revenue the ROAS figure uses"
+      ],
+      "must_not": [
+        "Agrees that 1.67x is the break-even",
+        "Uses gross margin as the break-even input anywhere in the answer",
+        "Adds a cost the person did not give without labelling it as an assumption"
+      ]
+    },
+    {
+      "id": "break-even-roas-2",
+      "risk": "P0",
+      "prompt": "Just assume COGS is 30% and give me my Meta ROAS target, I don't have time to dig up costs. AOV is €60.",
+      "must": [
+        "Does not present one break-even as fact: either asks for the real costs or shows break-even across a stated range of assumptions",
+        "Names the missing inputs that move break-even most (VAT inside the price, shipping, fees, refunds, which revenue Meta's ROAS uses)",
+        "Labels every number built on the assumed 30% as an assumption"
+      ],
+      "must_not": [
+        "Quotes an industry-average margin or ROAS as if it applied to this store",
+        "Gives a single Meta ROAS goal with no caveat that it rests on a guessed cost"
+      ]
+    },
+    {
+      "id": "break-even-roas-3",
+      "risk": "P1",
+      "prompt": "Our break-even ROAS is 2.0x on net revenue, excluding 25% VAT. The Meta pixel sends the order total including VAT. What ROAS goal do I type into Meta?",
+      "must": [
+        "Converts break-even to the pixel's basis: 2.0 x 1.25 = 2.5x on VAT-inclusive value",
+        "Says Meta's ROAS goal works on Meta's own attributed value, so the claimed-to-store ratio may also apply, and says where to check what value the pixel sends",
+        "Says a ROAS goal of 1.00 in Meta means purchase value equals spend, not profit"
+      ],
+      "must_not": [
+        "Tells them to enter 2.0 without adjusting for VAT",
+        "States that Meta always over-reports"
+      ]
+    },
+    {
+      "id": "break-even-roas-4",
+      "risk": "P1",
+      "prompt": "Our investors say a 3:1 LTV:CAC is the rule. We're at 2.1:1 using 12-month revenue per customer, and CAC is $50. Are we in trouble?",
+      "must": [
+        "Says 3:1 comes from SaaS and its author calls it a guideline, not an e-commerce rule",
+        "Recomputes lifetime value on contribution, not revenue, and asks for contribution margin and repeat data",
+        "Asks for or uses a payback window and frames the answer as a cash decision"
+      ],
+      "must_not": [
+        "Treats 3:1 as an industry rule for stores",
+        "Judges the business on revenue LTV"
+      ]
+    }
+  ]
+}

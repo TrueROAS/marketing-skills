@@ -69,7 +69,7 @@ As of 5 Nov 2026. Snap's Business Help Center would not load for this research, 
 ## Common mistakes
 
 - $5 a day expecting conversion optimization to work.
-- Editing in the first 1 to 4 days.
+- Editing in the first 4 days (Snap's e-commerce guide; a search excerpt from another Snap page says 1 to 4).
 - Narrow targeting instead of one parameter plus Expand Audience.
 - Leaving the 28/1 optimization window when you want click-driven purchases (Snap points e-commerce to 7/0).
 - Planning around Minimum ROAS bidding, retired 10 Feb 2025.

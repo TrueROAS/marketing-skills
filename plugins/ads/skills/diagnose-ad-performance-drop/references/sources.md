@@ -75,6 +75,23 @@ The metric tree identities, the log-share split, marginal ROAS and the worked ex
 | Options after the August change | Search Engine Journal, https://searchenginejournal.com/google-ads-target-based-bidding-update-for-ecommerce/581801 | Published 27 Jul 2026, read 5 Nov 2026 |
 | PMax lost priority over Standard Shopping (Oct 2024) | Search Engine Roundtable, https://seroundtable.com/google-ads-pmax-priority-standard-shopping-38265.html | Published 22 Oct 2024, read 5 Nov 2026 |
 
+## Unit traps and other platforms (read 5 Nov 2026)
+
+| Fact | Source |
+|---|---|
+| Google Ads API: `cost_micros` / 1,000,000; cost cannot be selected with `segments.conversion_action`; impression share as a decimal or "< 0.10" | Google's official diagnostics skill, https://github.com/google/skills (skills/ads/google-ads-api-account-diagnostics/SKILL.md, Apache-2.0). Check Google's API reference before relying on it |
+| AppLovin's reporting API is in UTC | https://support.applovin.com/en/growth/promoting-your-websites/api/web-reporting-api |
+| Snapchat's API defaults to conversion time; the Ads Manager impression-time default is a search excerpt (Snap's reporting-settings help page did not load) | https://developers.snap.com/marketing-api/Ads-API/measurement |
+
+## Methods in this skill
+
+- "A partial week is not a drop; a week with no tracked data is a gap, not a collapse" and the add-to-cart-by-source check (site vs ads, and mix shift): methods from the team behind these skills.
+
+## Inspired by
+
+- The data inventory with what each missing input blocks adapted from gomarble-ai/gomarble-ai-paid-media-claude-skills (custom license, idea only).
+- Ending with facts, hypotheses and missing data adapted from coreyhaines31/marketingskills, `ads` audit guardrails (MIT), which credits Marek Dąbrowski, "The Paid Ads Operator's Guide to Claude" (Adlume).
+
 ## Not verified, so left out
 
 - Meta reporting delays under Aggregated Event Measurement.

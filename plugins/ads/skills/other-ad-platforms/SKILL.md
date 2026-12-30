@@ -158,4 +158,4 @@ A store with $45 AOV and break-even ROAS of 2.0x has run TikTok Smart+ web Sales
 
 Each platform's own Ads Manager can split click from view conversions; use that first. If you want every platform's claim next to the same set of real orders, TrueROAS (made by the team behind these skills) matches every order to the visits and ads behind it, counts each order once, and shows it next to what the platform reports; it works alongside Triple Whale, Northbeam, Hyros and GA4. It tracks clicks, so it cannot see view-only conversions.
 
-Related skills: platform-vs-store-roas (reconciling and testing), break-even-roas (targets), cut-keep-or-scale (judging and scaling), ad-creative-testing (TikTok creative), meta-ads, google-ads.
+Related skills: platform-vs-store-roas (reconciling and testing), break-even-roas (targets), cut-keep-or-scale (judging), will-it-scale (scaling), ad-creative-testing (TikTok creative), meta-ads, google-ads.

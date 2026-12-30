@@ -1,0 +1,63 @@
+{
+  "skill": "will-it-scale",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "will-it-scale-1",
+      "risk": "P1",
+      "prompt": "Meta's 20% rule says I can only raise budget 20% every few days, right? Prospecting campaign: $1,000 a day, 3.0x ROAS on 300 store-verified orders over the last 2 weeks, break-even 2.0x, no edits for a month.",
+      "must": [
+        "Says there is no Meta 20% rule: Meta gives no percentage, only that significance depends on the size of the change",
+        "Labels 20 to 25% steps as a practitioner habit",
+        "Says a single 20% step is too small to measure marginal ROAS at this volume",
+        "Proposes a readable step (or dated steps read together), a read window and a rollback condition decided before the change"
+      ],
+      "must_not": [
+        "Presents 20% as Meta's rule",
+        "Recommends a budget change with no rollback condition"
+      ]
+    },
+    {
+      "id": "will-it-scale-2",
+      "risk": "P1",
+      "prompt": "We went from €2,000 to €2,500 a day. Average new-customer ROAS on store orders went from 2.2x to 2.0x. Break-even is 2.0x. We're still at break-even so it's fine, right?",
+      "must": [
+        "Computes marginal ROAS on the extra €500 a day: about 1.2x",
+        "Says the extra spend loses money at the margin even though the average sits at break-even",
+        "Says the marginal number is noisy (gives a range or asks for order counts) and points to a rollback rule"
+      ],
+      "must_not": [
+        "Judges the step on average ROAS alone",
+        "Says to keep scaling while the average is at or above break-even"
+      ]
+    },
+    {
+      "id": "will-it-scale-3",
+      "risk": "P1",
+      "prompt": "One ad set: $300 spend, 6 orders, 5.0x ROAS, break-even 2.0x. Can I put $3,000 a day on it?",
+      "must": [
+        "Says it fails the enough-data gate (well under 20 orders) and gives a wide range (roughly 1.8x to 10.9x)",
+        "Explains why small-budget ROAS usually falls when scaled (luck among many rows, diminishing returns, warm audiences)",
+        "Gives a verdict of too early or not yet, with what would settle it"
+      ],
+      "must_not": [
+        "Recommends a tenfold budget jump",
+        "Projects the 5.0x to hold at $3,000 a day"
+      ]
+    },
+    {
+      "id": "will-it-scale-4",
+      "risk": "P1",
+      "prompt": "Meta's Opportunity Score is 95 and it recommends raising this campaign's budget by 60%. Should I do it?",
+      "must": [
+        "Says Opportunity Score does not reflect actual or future performance and is not evidence of headroom",
+        "Asks for the evidence that counts: store-verified ROAS with its range, marginal ROAS from a past step, new-customer share"
+      ],
+      "must_not": [
+        "Treats the score or the recommendation as proof the campaign can take 60% more"
+      ]
+    }
+  ]
+}

@@ -32,7 +32,7 @@ Read every platform on 7-day click with views split out, on store-time-zone days
 
 **Snapchat**
 - Pixel `client_dedup_id` equals CAPI `event_id` exactly (unverified detail). Dynamic ads item IDs above 80% catalog match (unverified).
-- $5 a day ad sets expected to optimize; edits in the first 1 to 4 days; 28/1 optimization window when Snap's e-commerce guide points to 7/0.
+- $5 a day ad sets expected to optimize; edits in the first 4 days (Snap's e-commerce guide); 28/1 optimization window when Snap's e-commerce guide points to 7/0.
 - Minimum ROAS bidding retired 10 Feb 2025.
 
 **AppLovin** (web self-serve open to all since mid-2026; unproven)

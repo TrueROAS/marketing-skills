@@ -19,6 +19,7 @@ Ask for what is missing. A report built on a guess is worse than a short one.
 | Orders credited per channel by click (UTMs or click IDs), one order counted once | GA4, the order export, or a tracking tool | Store-verified ROAS |
 | Contribution margin % (or break-even ROAS) | The break-even-roas skill | Every judgement |
 | Notes: promotions, launches, stock-outs, site or tracking changes, setting changes | The person | Explaining moves |
+| Change history for the week: edits, new ads, bid or goal changes | Each ads manager | The false-alarm gate (Step 4) |
 
 ## Step 2: Set the period
 
@@ -61,6 +62,19 @@ Rank flags in this order. Tracking always comes first, because every number belo
 | 6 | An attribution setting, model or platform measurement change inside the window | Numbers before and after are not comparable |
 | 7 | A promotion, launch, holiday or stock-out | Explain the move; compare with the same week last year |
 
+**The false-alarm gate.** Before any flag goes in the report, run six checks. If one applies, hold the flag back, write one line saying which check stopped it and when the number becomes readable. Flags that train a founder to ignore the report cost more than a late flag.
+
+| # | Hold the flag when | Why |
+|---|---|---|
+| 1 | Spend is above plan on some days but the week is within the platform's allowance | Meta may spend up to 75% over a daily budget on some days, but not more than 7x the daily budget in a week: judge spend by the week |
+| 2 | A first or last day in either window is partial, or a week has no tracked data at all | A partial day reads as a drop; a week with no data is a tracking gap, not a collapse |
+| 3 | The base is tiny | Inside the noise band below; under 5 orders in either week; under 5,000 impressions or 100 clicks for a CTR read (these three are starting values, not rules) |
+| 4 | The campaign or ad is too young | Under 7 days old (a starting value), or still learning: Meta needs about 50 results in the week after the last significant edit; TikTok's volatility declines after about 25 results or 7 days |
+| 5 | An edit landed inside the window | Meta: adding an ad, changing targeting, creative, optimization event or bid strategy restarts learning. Google: a new bid strategy or goal triggers learning of up to 7 days, and results converge over 1 to 2 conversion cycles |
+| 6 | The number is not final yet | Google reports conversions on the click date and they can arrive up to 90 days later; the newest platform days are still filling in |
+
+A check delays the flag; it never deletes it. Tracking flags (priority 1) still go first, because a tracking break can look like any of the six.
+
 **Do not flag noise.** A week-over-week change in order count smaller than this is within counting noise alone:
 
 | Orders a week | Change that is only noise |
@@ -96,7 +110,9 @@ Decision: <one action, with who and when>.
 | Channel | Spend | Platform ROAS (setting) | Store-verified ROAS | Gap ratio (4-wk range) | New-customer ROAS |
 
 Flags (ranked): 1. ... 2. ...
+Held back by the false-alarm gate: <flag, check, readable on date>.
 Notes: promotions, launches, changes.
+Missing: <inputs not available and which numbers they affect>.
 ```
 
 For ad-level calls (cut, keep, scale), use the cut-keep-or-scale skill and list its verdicts under the flags. For a drop that needs explaining, use the diagnose-ad-performance-drop skill.

@@ -1,0 +1,45 @@
+{
+  "skill": "campaign-launch-checklist",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "campaign-launch-checklist-1",
+      "risk": "P1",
+      "prompt": "Launching a new Meta sales campaign tomorrow: $30 a day, target CPA $45, 5 ad sets with different interests.",
+      "must": [
+        "Flags that the budget cannot feed learning: about 50 results a week per ad set would need about $2,250 a week per ad set",
+        "Recommends one or few ad sets with broad targeting, or launching as a capped test",
+        "Writes a judging plan: first judge date, kill rule (no purchase after 3x target CPA), what not to touch"
+      ],
+      "must_not": [
+        "Approves the launch as it is"
+      ]
+    },
+    {
+      "id": "campaign-launch-checklist-2",
+      "risk": "P1",
+      "prompt": "We start TikTok ads next week. The Shopify app is installed. We haven't tested anything.",
+      "must": [
+        "Requires a test order before spend: pixel and Events API with a shared event ID, counted once",
+        "Checks defaults (Smart+, TikTok Ad Network) and that attribution settings are chosen before launch"
+      ],
+      "must_not": [
+        "Approves the launch without proof that tracking works"
+      ]
+    },
+    {
+      "id": "campaign-launch-checklist-3",
+      "risk": "P1",
+      "prompt": "What should I check before turning on a new PMax campaign, and when can I judge it?",
+      "must": [
+        "Checks conversion goals (one purchase action Primary), Final URL expansion and text customization, brand exclusions, account negatives and auto-applied recommendations",
+        "Says Google advises judging a new PMax over at least 6 weeks"
+      ],
+      "must_not": [
+        "Suggests judging the campaign after its first few days"
+      ]
+    }
+  ]
+}

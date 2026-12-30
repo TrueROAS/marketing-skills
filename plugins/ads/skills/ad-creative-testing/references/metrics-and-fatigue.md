@@ -53,6 +53,24 @@ Only stages with enough events get a verdict: use the rate formulas in `statisti
 
 **Before calling fatigue,** rule out tracking, the store (site-wide conversion rate) and the auction (CPM across the account). Fatigue shows on one ad or family; a drop across all ads at once points to something account-wide.
 
+## Wear-out against the ad's own best week
+
+A method, not a platform rule. The numbers are starting values to tune per account.
+
+| Step | Detail |
+|---|---|
+| Bucket | 7-day buckets per ad: impressions, reach, frequency, link clicks, 3-second plays. Daily frequency sits near 1 and reach cannot be summed across days, so daily data hides repetition |
+| Eligible | Ad at least 7 days old; only weeks with at least 1,000 impressions; at least 2 such weeks |
+| Peak | The ad's best week on link CTR (or hook rate for video) |
+| Flag | This week 30% or more below the peak while 7-day frequency is 2 or more |
+| Confirm | Cost per purchase over the same weeks. CTR down with a steady cost per purchase: "wearing out, not collapsed", keep it and prepare the replacement. Both down: replace |
+| States | New (under 7 days), too little data, peaking, steady, wearing out |
+| Lifespan | Median days from launch to the first worn week across worn ads; under 3 worn ads is only a hint. Plan a new ad about 7 days before that lifespan runs out |
+
+Reading order for any fatigue question: hook rate trend, link CTR trend, CPM together with CTR, then frequency. Frequency alone never proves fatigue or saturation. Group near-identical variants into families before judging repetition, because Meta counts exposures of the same image or video across ads (practitioners add the same point).
+
+Two kinds of wear-out (Braun and Moe, Marketing Science 2013): repetition (the same person sees the ad again) and copy wear-out (the ad ages over time). Pausing restores repetition wear-out. In their data, varying which creative each person saw by their history raised expected visits 12.7% and conversions 13.8%.
+
 ## Creative diversity
 
 - **Meta (22 Apr 2025):** "Meta Andromeda has already led to an 8% improvement in ads quality." Creative diversification is "creating a wide range of ad creatives with different themes, messages, and visuals to cater to diverse audience segments". "The biggest constraint you can put on your Meta strategy is the constraints you place on your creative process." Meta also reports that Advantage+ creative image generation gave "11% higher click-through-rate and 7.6% higher conversion rate" (Meta's own figure).
@@ -61,9 +79,21 @@ Only stages with enough events get a verdict: use the rate formulas in `statisti
 - **CTC's five dimensions (9 Sep 2026):** content style, messaging theme, hook type, format, spokesperson or visual identity. Each family should differ on at least 2 (3 of 5 for Q4). Colour, crop, headline or copy changes on the same base asset do not count, and neither does the same opening frame. This is CTC's reading; Meta's method is not public.
 - **Practitioner reading of targeting:** Foxwell Digital (9 Oct 2026) reports buyers seeing the creative decide who sees the ad, with interest inputs treated as hints.
 
+- **Meta (16 Dec 2025):** the system "groups together ads that share key visual and thematic attributes"; "When multiple ads look or feel alike, these are seen as variations of the same creative". Iteration is "two ads with identical visuals, but different text CTAs"; diversification is "two distinctly different pieces of creative". Meta asks for ads "truly different in look, feel, storyline, and message", and gives no count. This is stronger and more direct than the practitioner readings above.
+
 ## Volume
 
-- Motion's 2026 creative benchmarks (550k ads): only about 5% of ads become winners. More launches mean more winners "because more tests", not better predictions.
+- Motion's 2026 creative benchmarks (578,750 creatives, 6,015 accounts, $1.29B Meta spend, 1 Sep 2025 to 1 Jan 2026): spend winners (10x the account's median spend and at least $500) were 3.7% of creatives in accounts under $10k a month and 8.2% over $1M. Motion: low hit rates are "a statistical feature, not a quality signal", and a spend winner can still lose money.
+
+| Monthly Meta spend | Creatives tested per week | Hit rate |
+|---|---|---|
+| Under $10k | 2.8 | 4.0% |
+| $10k to $50k | 4.1 | 6.4% |
+| $50k to $200k | 6.6 | 8.1% |
+| $200k to $1M | 11.2 | 8.6% |
+| Over $1M | 18.8 | 8.8% |
+
+- In Motion's medium tier, the top 25% of accounts tested 15.9 creatives a week against 6.6 for all, and found 2.0 winners a month against 0.7: "The ratio of winners to volume stays consistent; the absolute output doesn't." Association, not cause.
 - Meta for Business (19 Nov 2024): at least 20 diversified ads in ASC, 20 to 30% of budget on testing new ads, new ads weekly.
 - TikTok (search excerpt, verify): hook in the first 6 seconds and the content proposition in the first 3 seconds; skip long intros and logo animations.
 - Meta's Reels and Stories safe zones: check Meta's current Ads Guide before producing. The percentages in circulation were not re-checked here.

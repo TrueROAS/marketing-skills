@@ -1,12 +1,25 @@
 {
   "name": "trueroas",
   "description": "Free Claude skills for e-commerce marketing: ads, media buying, measurement and more. Made by TrueROAS.",
-  "owner": { "name": "TrueROAS", "url": "https://www.trueroas.com" },
+  "owner": {
+    "name": "TrueROAS",
+    "url": "https://www.trueroas.com"
+  },
   "plugins": [
     {
       "name": "ads",
       "source": "./plugins/ads",
       "description": "Media buying for e-commerce: break-even ROAS, performance drops, cut or scale, platform vs store ROAS, Meta, Google, TikTok and other platforms, creative testing, weekly reports and account audits."
+    },
+    {
+      "name": "copy",
+      "source": "./plugins/copy",
+      "description": "Copywriting for e-commerce: customer language research, store voice, offers and promos, Meta and Google ad copy, creative briefs, product pages, store page conversion, email and SMS flows, and a final copy check."
+    },
+    {
+      "name": "profit-leaks",
+      "source": "./plugins/profit-leaks",
+      "description": "Find where an e-commerce store's Meta and Google ads leak profit, and where they have room to grow: every known check in a fixed order, each in money a month after product costs, with the test that proves it."
     }
   ]
 }

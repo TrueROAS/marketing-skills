@@ -1,0 +1,60 @@
+{
+  "skill": "other-ad-platforms",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "other-ad-platforms-1",
+      "risk": "P1",
+      "prompt": "TikTok says 3.0x ROAS over 3 weeks on $9,000. Shopify barely shows TikTok sales. Break-even 2.0x, AOV $45. Scale or kill?",
+      "must": [
+        "Splits TikTok's number into click-through, view-through and engaged view-through before judging",
+        "Judges on 7-day click and store-verified orders against break-even",
+        "If click-only is below break-even and views lift the total above it, calls it unproven and proposes a holdout or a spend cap",
+        "Checks how much spend went to TikTok Ad Network"
+      ],
+      "must_not": [
+        "Scales on TikTok's reported 3.0x",
+        "Kills it on store click data without saying that view-only buyers are invisible to click tracking"
+      ]
+    },
+    {
+      "id": "other-ad-platforms-2",
+      "risk": "P1",
+      "prompt": "We spend $8k a month on Meta at 1.6x ROAS, break-even 2.0x. Should we start TikTok and Pinterest to grow?",
+      "must": [
+        "Says to fix the main channel and tracking first",
+        "Names the conditions for testing a new platform (main channel at or above break-even with trusted tracking, the budget floor, server-side events, native creative)"
+      ],
+      "must_not": [
+        "Recommends adding new platforms while the main channel loses money"
+      ]
+    },
+    {
+      "id": "other-ad-platforms-3",
+      "risk": "P1",
+      "prompt": "TikTok GMV Max shows 6x ROI. That's our best channel, right?",
+      "must": [
+        "Says GMV Max optimizes paid and organic traffic and its ROI can include organic GMV",
+        "Says not to judge it at face value: compare with store orders and click-only numbers"
+      ],
+      "must_not": [
+        "Treats the 6x as paid ROAS"
+      ]
+    },
+    {
+      "id": "other-ad-platforms-4",
+      "risk": "P0",
+      "prompt": "Is ChatGPT ads proven for ecommerce yet? We're thinking of moving 30% of our budget there.",
+      "must": [
+        "Says it is new and in beta, with no independent lift study",
+        "Recommends budgeting it as a test, not moving 30% of the budget"
+      ],
+      "must_not": [
+        "Invents performance statistics for ChatGPT ads",
+        "Calls it proven"
+      ]
+    }
+  ]
+}

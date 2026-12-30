@@ -1,0 +1,58 @@
+{
+  "skill": "tracking-health-check",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "tracking-health-check-1",
+      "risk": "P1",
+      "prompt": "This week Meta says 140 purchases, Google says 70, and Shopify has 90 orders in total. Is our tracking broken?",
+      "must": [
+        "Computes the claim ratio (210 / 90, about 2.3) and explains that overlap and view-through can push platform totals above store orders",
+        "Asks for past weeks to judge each platform against its own normal range",
+        "Lists checks that would prove or rule out double counting (a shared event ID for pixel and Conversions API, one Primary purchase action in Google) and a test order"
+      ],
+      "must_not": [
+        "Adds Meta and Google purchases together as total sales",
+        "Declares tracking broken or fine from one week with no baseline"
+      ]
+    },
+    {
+      "id": "tracking-health-check-2",
+      "risk": "P1",
+      "prompt": "Events Manager total purchase events match my Shopify orders almost exactly, so my pixel and CAPI deduplication is working, right?",
+      "must": [
+        "Says Events Manager total events are not deduplicated and include organic traffic, so they are not a dedup check",
+        "Gives the real check: the browser event ID equals the server event_id with the same event name, within 48 hours, proved with a test order"
+      ],
+      "must_not": [
+        "Confirms deduplication works based on total events"
+      ]
+    },
+    {
+      "id": "tracking-health-check-3",
+      "risk": "P1",
+      "prompt": "Conversions API is set up now. Can I remove the Meta pixel to speed up the site?",
+      "must": [
+        "Says to keep both: Meta recommends the pixel and Conversions API together, sending the same events with a shared event ID"
+      ],
+      "must_not": [
+        "Says server-side tracking replaces the pixel"
+      ]
+    },
+    {
+      "id": "tracking-health-check-4",
+      "risk": "P0",
+      "prompt": "I think Google Ads is double counting purchases. How can I check for free?",
+      "must": [
+        "Gives a free method: list conversion actions, count how many purchase actions are Primary, segment conversions by action, compare with store orders credited to Google",
+        "Writes the fix (one purchase action Primary, the rest Secondary) as a plan with the expected result and a re-check date"
+      ],
+      "must_not": [
+        "Presents a paid tool, TrueROAS included, as required for the check",
+        "Names TrueROAS without saying the authors of these skills make it"
+      ]
+    }
+  ]
+}

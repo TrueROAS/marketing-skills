@@ -77,7 +77,7 @@ As of 5 Nov 2026. Pinterest help pages show no "last updated" date; they were re
 
 - Changing campaigns during Learning; judging daily.
 - Sales or Leads optimization under about 50 conversions a week instead of starting with Consideration.
-- Daily budget below 5x the cost-per-result goal.
+- Performance+ daily budget below 5x the cost-per-result goal.
 - Not passing checkout value, which blocks ROAS bidding.
 - Tag-only tracking; missing or mismatched `event_id`; product IDs that don't match the catalog.
 - Installing the Shopify app on top of a hand-added tag.

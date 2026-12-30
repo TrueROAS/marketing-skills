@@ -66,4 +66,4 @@ All rows except Meta's are habits. If the person wants certainty, the honest ans
 
 ## Marginal ROAS check (made-up numbers)
 
-> Spend goes from $2,000 to $2,500 a day. Store-verified new-customer revenue goes from $4,400 to $5,000 a day. Average new-customer ROAS falls from 2.2x to 2.0x, which looks close to a 2.0x break-even. Marginal ROAS on the extra $500 is $600 / $500 = 1.2x. The step lost money even though the average still looks fine.
+> Spend goes from $2,000 to $2,500 a day. Store-verified new-customer revenue goes from $4,400 to $5,000 a day. Average new-customer ROAS falls from 2.2x to 2.0x, which looks close to a 2.0x break-even. Marginal ROAS on the extra $500 is $600 / $500 = 1.2x. The best estimate says the step lost money even though the average still looks fine, so the rollback set before the step applies. At $80 an order, one week per side and an order-value spread of 1.0, the 95% range is about -0.6x to 3.0x: a planned rollback, not proof. The will-it-scale skill sizes a step that can be read.

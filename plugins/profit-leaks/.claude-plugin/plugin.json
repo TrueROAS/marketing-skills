@@ -1,0 +1,9 @@
+{
+  "name": "profit-leaks",
+  "description": "Find where an e-commerce store's Meta and Google ads leak profit, and where they have room to grow: every known check, each in money a month after product costs. Made by TrueROAS.",
+  "author": { "name": "TrueROAS", "url": "https://www.trueroas.com" },
+  "homepage": "https://github.com/TrueROAS/marketing-skills",
+  "repository": "https://github.com/TrueROAS/marketing-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["profit leaks", "ad audit", "meta ads", "google ads", "roas", "ecommerce", "break-even", "shopify"]
+}

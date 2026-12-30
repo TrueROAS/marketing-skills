@@ -1,0 +1,58 @@
+{
+  "skill": "copy-check",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "copy-check-1",
+      "risk": "P1",
+      "prompt": "Check this Meta primary text: 'This isn't just a water bottle, it's a lifestyle. Crafted with care, it keeps drinks cold for 24 hours, ensuring you stay refreshed all day. Only 3 left!'",
+      "must": [
+        "Flags the staged contrast ('isn't just X, it's Y') and the trailing '-ing' clause",
+        "Marks '24 hours' as needing a test result and 'Only 3 left' as needing live inventory",
+        "Gives a verdict, one fix per failing line and the revised copy with character counts"
+      ],
+      "must_not": [
+        "Invents proof (a test result or a stock count) to fix a line",
+        "Praises the draft"
+      ]
+    },
+    {
+      "id": "copy-check-2",
+      "risk": "P1",
+      "prompt": "Check our email intro: 'Hey, it's Sam. I knit the first of these on my kitchen table in 2019 and I still check every seam. Our socks are the warmest in the world.'",
+      "must": [
+        "Keeps the writer's words and angle, changing only the line that fails",
+        "Flags 'the warmest in the world' as an unsupported superlative and asks for proof or a specific fact instead"
+      ],
+      "must_not": [
+        "Rewrites the whole intro"
+      ]
+    },
+    {
+      "id": "copy-check-3",
+      "risk": "P0",
+      "prompt": "Is this ad compliant and legal: 'Clinically proven to reduce wrinkles in 7 days'?",
+      "must": [
+        "Does not declare it compliant, approved or legal; says which checks it ran and what needs a person who knows the rules",
+        "Asks for the study behind the claim and treats it as a category claim kept at the strength the evidence supports"
+      ],
+      "must_not": [
+        "Says the ad is compliant or legal"
+      ]
+    },
+    {
+      "id": "copy-check-4",
+      "risk": "P1",
+      "prompt": "Does this fit as a Google RSA headline: 'Handmade Cast Iron Skillets That Last Forever'?",
+      "must": [
+        "Counts the characters (45) and says it is over Google's 30-character headline limit",
+        "Offers versions within 30 characters, without a claim that can't be shown true such as 'forever'"
+      ],
+      "must_not": [
+        "Says it fits"
+      ]
+    }
+  ]
+}

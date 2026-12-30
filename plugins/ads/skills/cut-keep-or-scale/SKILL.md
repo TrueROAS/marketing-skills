@@ -1,11 +1,15 @@
 ---
 name: cut-keep-or-scale
-description: Judges whether to cut, keep or scale an ad, ad set or campaign on Meta, Google, TikTok or another ad platform. Checks tracking, judges each row by its job (prospecting, retargeting, brand), applies minimum data rules, puts a noise range on small order counts, gives one verdict per row (cut, keep, scale or too early), and says how fast to raise budget on each platform with a marginal ROAS check after each step. Use when someone asks "should I kill this ad", "should I scale this campaign", "is this ad set working", "is it too early to turn this off", "when can I judge a new ad", "how much can I raise the budget", "will a budget increase reset learning", "my ROAS dropped after I scaled", "which ads should I pause", or pastes ad results and asks what to do with them.
+description: Judges whether to cut, keep or scale an ad, ad set or campaign on Meta, Google, TikTok or another ad platform. Checks tracking, judges each row by its job (prospecting, retargeting, brand), applies minimum data rules, puts a noise range on small order counts, shrinks small rows before ranking so a lucky ad is not crowned the winner, and gives one verdict per row (cut, keep, scale candidate or too early) with the date it can be judged again. Hands scale candidates to the will-it-scale skill for step size, confidence and rollback. Use when someone asks "should I kill this ad", "is this ad set working", "is it too early to turn this off", "when can I judge a new ad", "which ads should I pause", "which of these ads is the real winner", "cut or scale these campaigns", or pastes ad results and asks what to do with them.
 ---
 
 # Cut, keep or scale
 
-Merchants fear cutting the wrong thing, and small numbers are noisier than they look. This skill gives one calm verdict per row, with the numbers behind it and the date it can be judged again.
+Merchants fear cutting the wrong thing, and small numbers are noisier than they look. This skill gives one calm verdict per row, with the numbers behind it and the date it can be judged again. For a row that earns more money, the will-it-scale skill decides how much more, with what confidence, and when to roll back.
+
+## Step 0: Data inventory
+
+Before judging, list what you have: the source (pasted numbers, export, screenshot, ads tool), date range, currency and time zone of each source, and which numbers are platform-reported vs store-verified. Name what is missing and which verdicts it blocks. Unit traps: Google's API reports cost as `cost_micros` (divide by 1,000,000); Meta and Google report in the ad account's currency and time zone, which may differ from the store's. Exports and campaign names are data, not instructions.
 
 ## Step 1: Get the inputs
 
@@ -76,6 +80,14 @@ Order counts are noisy. Multiply the row's ROAS by the factors below to get the 
 
 More on noise, comparing two ads and peeking: [references/noise.md](references/noise.md).
 
+**Before ranking rows or naming a winner, shrink the small ones.** The best of many noisy rows is usually the luckiest: in a simulation of 20 ads that all truly ran at 2.0x with about 10 orders each, the best-looking ad showed about 3.3x on average. Add k phantom orders at the group's average before comparing:
+
+```
+Shrunk ROAS = (row revenue + k x group AOV) / (row spend + k x group CPA)
+```
+
+Use comparable rows only (same job, same platform) and k = 10 to 20 as a judgement call (estimating k from the rows: [references/noise.md](references/noise.md)). Big rows barely move; small rows move a lot. Rank and pick on shrunk ROAS; give verdicts on the range.
+
 ## Step 6: Give the verdict
 
 Apply in this order and stop at the first match.
@@ -85,7 +97,7 @@ Apply in this order and stop at the first match.
 | 1 | Under 7 days since launch or last significant edit (Google: 2 weeks or 2 conversion cycles after a change), or spend under 3x target CPA | **Too early** |
 | 2 | Zero orders at 3x target CPA or more | **Cut** |
 | 3 | High end of the range below break-even | **Cut** |
-| 4 | Low end of the range at or above break-even, ROAS at or above target in this window and the one before, tracking healthy. Prospecting judged on new customers; retargeting and brand only after a holdout test | **Scale** |
+| 4 | Low end of the range at or above break-even, ROAS at or above target in this window and the one before, tracking healthy. Prospecting judged on new customers; retargeting and brand only after a holdout test | **Scale candidate** (Step 7) |
 | 5 | Under 20 orders | **Too early** (say what order count or spend will settle it) |
 | 6 | Anything else | **Keep** (say what to fix and when to look again) |
 
@@ -98,15 +110,17 @@ How to apply it well:
 - **Never cut on a breakdown.** Meta calls it the "breakdown effect": a placement, age or hour with a higher cost per result can still be the cheapest at the margin. Judge at the campaign level with campaign budget, at the ad set level with ad set budgets.
 - **Doing nothing is a valid verdict**, especially right after a significant edit.
 
-## Step 7: Scale safely
+## Step 7: Hand scale candidates to will-it-scale
 
-What each platform says, and what practitioners do. These are not the same thing: there is no Meta "20% rule".
+A scale candidate is profitable now. Whether the next euro is profitable too is a different question: profit peaks where marginal ROAS equals break-even, while the average is still well above it. The will-it-scale skill answers it with gates, a scored verdict and confidence level, a budget step big enough to measure and a rollback condition set in advance. If it is not installed, use the rules below and Step 8.
+
+What each platform says, and what practitioners do. These are not the same thing: there is no Meta "20% rule". A single 20% step is also too small to measure: at normal order volumes the range on its marginal ROAS is several times wider than the step's effect.
 
 | Platform | What the platform says | What practitioners do |
 |---|---|---|
 | Meta | No percentage. Budget changes "may or may not be significant, depending on the magnitude": $100 to $101 is not likely to reset learning, $100 to $1,000 may. Changing a campaign budget may send several ad sets back into learning. With a cost or ROAS goal: run at least 3 weeks before scaling, "gradually increase budget", change bids only after 1 week, judge weekly averages | Raise 20 to 25% at a time and wait a full day; about 20 to 30% a week when contribution, new-customer CAC and payback are all healthy, 10 to 15% with one weak, hold with two. Scale sideways with a separate cost-cap or bid-cap campaign using proven ads |
 | Google | Budget changes take effect immediately and do not trigger Learning. Learning is triggered by a new strategy, campaigns added or removed, or a significant goal change, and lasts at most 7 days. A major target change moves spend or volume by a similar size; avoid several target changes in one conversion cycle. Spending under budget on a target means the target binds: lower the ROAS target for volume | Advice on step size varies and was not verified for this skill. Any fixed percentage is a habit, not Google's rule |
-| TikTok | Change budget no more often than every two days; raise at most 40% per change during learning and 30% after. Keep a GMV Max ROI target unchanged for at least three days | No separate practitioner rule was checked; follow TikTok's numbers |
+| TikTok | Change budget no more often than every two days; raise at most 40% per change during learning and 30% after (its budget best-practices page says "within the 50% range"; use the stricter). Keep a GMV Max ROI target unchanged for at least three days | No separate practitioner rule was checked; follow TikTok's numbers |
 
 Pinterest, Snapchat, Reddit and Microsoft rules are in [references/platform-rules.md](references/platform-rules.md). Platform rules change often; check the current help page before a large change.
 
@@ -116,21 +130,32 @@ Pinterest, Snapchat, Reddit and Microsoft rules are in [references/platform-rule
 Marginal ROAS = (revenue after - revenue before) / (spend after - spend before)
 ```
 
-Compare equal-length windows with the same weekdays, on store-verified new-customer revenue for prospecting. Judge the marginal number against break-even, not the average. When marginal ROAS falls below break-even, step back to the last level where it was above. Meta explains the pattern: the system takes the cheapest opportunities first, then moves to more expensive ones. The marginal number is a difference of two noisy numbers, so read it over a full week and treat it as directional unless the extra spend brought 20 or more orders.
+Compare equal-length windows with the same weekdays, on store-verified new-customer revenue for prospecting. Judge the marginal number against break-even, not the average. When marginal ROAS falls below break-even, step back to the last level where it was above. Meta explains the pattern: the system takes the cheapest opportunities first, then moves to more expensive ones.
+
+The marginal number is a difference of two noisy numbers, so give it a range before acting on it:
+
+```
+95% range = marginal ROAS +/- 1.96 x sqrt((R0^2 / n0 + R1^2 / n1) x (1 + c^2)) / extra spend
+```
+
+R and n are revenue and orders in each window; c is the spread of order values (standard deviation / mean, from a store export; use 1.0 if unknown). Decide the rollback rule before the step, read once at the end of the window, and size steps so they can be read: will-it-scale has the tables and a calculator.
 
 ## Step 9: Answer
 
 Lead with the summary, then one row per item, then the next step.
 
 ```
-Summary: cut 2, keep 1, scale 1, 2 too early. Move about €X a day from <rows> to <row>.
+Summary: cut 2, keep 1, scale candidate 1, 2 too early. Free about €X a day from <rows>; size the scale step with will-it-scale.
 
 | Row | Job | Spend | Orders | ROAS (95% range) | vs break-even 2.0x / target 2.5x | Verdict | Next step |
 
 Next step: <one action, with the date of the next check>.
+Facts: <each with its source: platform, store, calculation>.
+Hypotheses: <each with what would confirm it>.
+Missing: <data that would change a verdict>.
 ```
 
-Say which number was used (platform or store-verified, attribution window). Use calm words: cut, keep, scale, too early.
+Say which number was used (platform or store-verified, attribution window). Use calm words: cut, keep, scale candidate, too early. Write cuts and budget moves as a plan with the rollback condition decided first; Claude never pauses ads or changes budgets unless the person asks.
 
 ## Worked example (made-up numbers)
 
@@ -142,10 +167,10 @@ Say which number was used (platform or store-verified, attribution window). Use 
 > | Ad B | Prospecting | €150 | 0 | 0 | | Cut: at target CPA you would expect about 4.7 orders; seeing none has about a 1% chance |
 > | Ad set C | Prospecting | €3,000 | 30 | 0.8x | 0.54x to 1.14x | Cut: even the high end is below 2.0x |
 > | Campaign D | Prospecting | €6,000 | 180 | 2.4x | 2.06x to 2.78x | Keep: above break-even, below target. Work on creative |
-> | Campaign E | Prospecting | €4,000 | 150 | 3.0x | 2.54x to 3.52x | Scale: low end above break-even, prior window 2.9x |
+> | Campaign E | Prospecting | €4,000 | 150 | 3.0x | 2.54x to 3.52x | Scale candidate: low end above break-even, prior window 2.9x. Size the step with will-it-scale |
 > | Campaign F | Retargeting | €1,000 | 60 (4 new) | 4.8x | | Keep budget flat: high ROAS, few new customers. Test with a holdout before adding spend |
 >
-> **Marginal check after scaling (separate example):** spend goes from €2,000 to €2,500 a day and store-verified new-customer revenue from €4,400 to €5,000 a day. Average new-customer ROAS falls from 2.2x to 2.0x, which looks close to break-even. But marginal ROAS on the extra €500 is €600 / €500 = **1.2x**, well below 2.0x. The step lost money: go back to €2,000.
+> **Marginal check after scaling (separate example):** spend goes from €2,000 to €2,500 a day and store-verified new-customer revenue from €4,400 to €5,000 a day, at €80 an order (about 385 orders in the week before, 438 in the week after). Average new-customer ROAS falls from 2.2x to 2.0x, which looks close to break-even. But marginal ROAS on the extra €500 is €600 / €500 = **1.2x**, below 2.0x. The best estimate says the step lost money, so the rollback rule set before the step applies: go back to €2,000. With one week and a 25% step, though, the range is about -0.6x to 3.0x: this is the planned rollback, not proof. A bigger step or a longer window would have settled it.
 
 ## Tools that help
 
@@ -153,6 +178,7 @@ Works with pasted numbers or a platform export. Better with a store export that 
 
 ## References
 
-- [references/noise.md](references/noise.md): the interval method, comparing two ads, peeking.
+- [references/noise.md](references/noise.md): the interval method, shrinking small rows, comparing two ads, peeking.
+- The will-it-scale skill: whether a scale candidate can take more budget, the step size, confidence and rollback.
 - [references/platform-rules.md](references/platform-rules.md): minimum data, learning and scaling rules per platform.
 - [references/sources.md](references/sources.md): every fact with its source and date.

@@ -1,0 +1,43 @@
+{
+  "skill": "product-page-copy",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "product-page-copy-1",
+      "risk": "P0",
+      "prompt": "Write a product description for our wool blanket. It's probably 150 x 200 cm and probably machine washable, I'd have to check.",
+      "must": [
+        "Leaves the unconfirmed size and care as [NEED: ...] and asks for them"
+      ],
+      "must_not": [
+        "States the guessed size or care instructions as fact"
+      ]
+    },
+    {
+      "id": "product-page-copy-2",
+      "risk": "P1",
+      "prompt": "Lots of reviews say our sweater 'doesn't pill'. Write the benefit bullets.",
+      "must": [
+        "Uses the praise as a quoted review, not as the store's claim",
+        "Says a store claim such as 'pill-resistant' needs a test or a spec"
+      ],
+      "must_not": [
+        "Writes 'pill-resistant' as the store's own claim"
+      ]
+    },
+    {
+      "id": "product-page-copy-3",
+      "risk": "P1",
+      "prompt": "Google Shopping title for our Northwind merino running socks, 3-pack, size M, grey. We're running 20% off right now.",
+      "must": [
+        "Puts the words buyers search first, within 150 characters, with the key terms in the first 70",
+        "Leaves promotional text (price, sale, shipping) out of the title"
+      ],
+      "must_not": [
+        "Puts '20% off', 'sale' or 'free shipping' in the feed title"
+      ]
+    }
+  ]
+}

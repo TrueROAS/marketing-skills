@@ -1,6 +1,6 @@
 ---
 name: meta-ads
-description: Set up, scale and check Meta (Facebook and Instagram) ads for an e-commerce store under Meta's 2026 rules. Covers Advantage+ sales campaigns and account structure, new vs existing customers, the learning phase, budgets and scaling, cost per result goal (cost cap), ROAS goal and bid cap, placements and account-level controls, creative diversity, attribution settings after the March 2026 click change, and Conversions API, deduplication and Event Match Quality. Use when someone asks "how should I structure my Meta ads", "should I use Advantage+", "my ad set is stuck in learning limited", "how fast can I scale this campaign", "what ROAS goal should I set", "cost cap or bid cap", "why did Meta spend more than my daily budget", "how do I exclude Audience Network now", "my Meta ROAS dropped in March", "is my Conversions API set up right", or wants a Meta account checked for wasted spend. Works from pasted numbers, Ads Manager exports or screenshots.
+description: Set up, scale and check Meta (Facebook and Instagram) ads for an e-commerce store under Meta's 2026 rules. Covers Advantage+ sales campaigns and account structure, new vs existing customers, the learning phase, budgets and scaling, cost per result goal (cost cap), ROAS goal and bid cap, placements and account-level controls, creative diversity, attribution settings after the March 2026 click change, and Conversions API, deduplication and Event Match Quality. Use when someone asks "how should I structure my Meta ads", "should I use Advantage+", "my ad set is stuck in learning limited", "how fast can I scale this campaign", "should I use a ROAS goal", "cost cap or bid cap", "why did Meta spend more than my daily budget", "how do I exclude Audience Network now", "my Meta ROAS dropped in March", "is my Conversions API set up right", or wants a Meta account checked. For a waste sweep across platforms use find-ad-waste. Works from pasted numbers, Ads Manager exports or screenshots.
 ---
 
 # Meta ads for e-commerce
@@ -105,7 +105,7 @@ Procedure:
 | More budget does not spend | The goal binds: loosen it, update creative or expand the audience |
 
 3. Pick a step size and say it is a practitioner habit (Foxwell's 20 to 30% a week is one example).
-4. After each step, compute marginal ROAS on store revenue: (revenue after minus revenue before) divided by (spend after minus spend before), per week. Stop stepping when marginal ROAS falls under break-even, even if the average still looks fine. The `cut-keep-or-scale` skill has the full verdict rules.
+4. After each step, compute marginal ROAS on store revenue: (revenue after minus revenue before) divided by (spend after minus spend before), per week. Stop stepping when the best estimate of marginal ROAS falls under break-even, even if the average still looks fine; if its range spans break-even, hold and extend the window. The `cut-keep-or-scale` skill has the full verdict rules. The will-it-scale skill has the range on that number and the step size you can actually measure.
 
 ## 6. Bid strategies
 

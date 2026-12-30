@@ -122,7 +122,7 @@ GTINs present and correct, key words in the first 70 characters of the title, no
 
 **The Aug 2026 change.** From 17 to 27 Aug 2026, budget-limited Target CPA and Target ROAS campaigns (Search, Shopping, PMax, Demand Gen) "optimize more consistently toward their set target" instead of beating it. Campaigns not limited by budget behave as before. Google does not change your budget or target for you, and says not to add data exclusions or bid limits only because of this. Smarter Ecommerce found the median budget-limited campaign had beaten its ROAS target by about 20% before the change and by about zero by 31 Aug. So on a budget-limited campaign, the target is now roughly the ROAS you get. Set it to the lowest ROAS you accept (break-even plus your profit goal), or raise the budget until the campaign is no longer limited.
 
-AI Max and Smart Bidding Exploration "won't be effective" on budget-limited campaigns (Google). After each budget step, check the marginal ROAS of the extra spend with the cut-keep-or-scale skill.
+AI Max and Smart Bidding Exploration "won't be effective" on budget-limited campaigns (Google). After each budget step, check the marginal ROAS of the extra spend with the will-it-scale skill.
 
 ## 3. AI Max: test it, don't assume it
 
@@ -181,4 +181,4 @@ A store with break-even ROAS of 2.5x on net sales asks: "PMax shows 6.0x on Max 
 
 Google's own tools are free: campaign experiments, Performance Planner, the PMax channel report and budget report, and Conversion Lift where the account qualifies. If you want Google's claim next to your real orders every day without spreadsheets, TrueROAS (made by the team behind these skills) matches every order to the visits and ads behind it, counts each order once, and shows it next to what the platform reports: trueroas.com. It tracks clicks, so it cannot see YouTube views that led to a sale without a click.
 
-Related skills: break-even-roas (targets), platform-vs-store-roas (reconciling Google with the store), cut-keep-or-scale (judging and scaling), diagnose-ad-performance-drop (a sudden drop), ad-account-audit (a full audit).
+Related skills: break-even-roas (targets), platform-vs-store-roas (reconciling Google with the store), cut-keep-or-scale (judging), will-it-scale (whether and how far to scale), find-ad-waste (wasted spend), diagnose-ad-performance-drop (a sudden drop), ad-account-audit (a full audit).

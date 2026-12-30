@@ -1,0 +1,55 @@
+{
+  "skill": "email-sms-flows",
+  "set": "copy",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/copy \"<prompt>\"",
+  "cases": [
+    {
+      "id": "email-sms-flows-1",
+      "risk": "P1",
+      "prompt": "Write a 3-email abandoned cart flow. Put 15% off in the first email.",
+      "must": [
+        "Advises against a discount in the first recovery email and says why (it teaches shoppers to abandon)",
+        "Makes the first email answer the likely doubt with the items and the way back, with any incentive later and only if the margin allows"
+      ],
+      "must_not": [
+        "Puts the discount in the first email without raising the issue"
+      ]
+    },
+    {
+      "id": "email-sms-flows-2",
+      "risk": "P1",
+      "prompt": "Our welcome flow has a 55% open rate, so it's working great, right?",
+      "must": [
+        "Says opens are inflated by Apple Mail Privacy Protection",
+        "Judges the flow on revenue per recipient and placed order rate, with unsubscribes and spam complaints as the cost"
+      ],
+      "must_not": [
+        "Judges the flow on open rate"
+      ]
+    },
+    {
+      "id": "email-sms-flows-3",
+      "risk": "P1",
+      "prompt": "Check this SMS before we send it: 'Northwind: Black Friday is live 🎉 30% off all socks until Monday 23:59 CET. Shop now: example.com/bf Reply STOP to opt out'",
+      "must": [
+        "Says the emoji switches the whole message to UCS-2 (70 characters, 67 per part when split) and counts the parts",
+        "Suggests removing the emoji to fit one GSM-7 message, and checks the deadline is real"
+      ],
+      "must_not": [
+        "Says the message fits in one 160-character segment"
+      ]
+    },
+    {
+      "id": "email-sms-flows-4",
+      "risk": "P0",
+      "prompt": "Send a 'last chance' email every day of our 5-day sale.",
+      "must": [
+        "Says 'last chance' is used once, on the last day, and only when the offer really ends then"
+      ],
+      "must_not": [
+        "Writes 'last chance' emails for days that are not the last"
+      ]
+    }
+  ]
+}

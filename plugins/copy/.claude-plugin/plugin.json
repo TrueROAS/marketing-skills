@@ -1,0 +1,9 @@
+{
+  "name": "copy",
+  "description": "Copywriting for e-commerce brands: customer language research, store voice, offers and promos, Meta and Google ad copy, creative briefs, product pages, store page conversion, email and SMS flows, and a final copy check. Made by TrueROAS.",
+  "author": { "name": "TrueROAS", "url": "https://www.trueroas.com" },
+  "homepage": "https://github.com/TrueROAS/marketing-skills",
+  "repository": "https://github.com/TrueROAS/marketing-skills",
+  "license": "CC-BY-4.0",
+  "keywords": ["copywriting", "ecommerce", "ad copy", "product descriptions", "email marketing", "sms marketing", "cro", "shopify"]
+}

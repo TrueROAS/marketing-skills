@@ -1,0 +1,159 @@
+{
+  "description": "Routing evals: each case is a question a founder or media buyer might type, and the skill that should load for it (expect), or null when no skill from this repo should load. near_miss names the neighbouring skill the question is most likely to be confused with. accept lists other skills that are also a correct answer for a genuinely mixed question. Run with scripts/run-evals.mjs.",
+  "last_checked": "5 Nov 2026",
+  "cases": [
+    { "id": "ber-1", "expect": "break-even-roas", "prompt": "whats my breakeven roas? AOV is around $65, COGS about $22, shipping costs us $7, payment fees maybe 3%" },
+    { "id": "ber-2", "expect": "break-even-roas", "prompt": "Is a 2.1 ROAS actually good for us or are we losing money on every order?" },
+    { "id": "ber-3", "expect": "break-even-roas", "prompt": "what target ROAS should I put in Google Shopping if I want 15% profit after ads" },
+    { "id": "ber-4", "expect": "break-even-roas", "prompt": "how much can I afford to pay to get a new customer if people reorder about twice a year" },
+
+    { "id": "cks-1", "expect": "cut-keep-or-scale", "prompt": "should I kill this ad? spent $180, 1 purchase, been running 3 days" },
+    { "id": "cks-2", "expect": "cut-keep-or-scale", "prompt": "here are my 8 ad sets from the last 14 days with spend, purchases and ROAS. which ones do I pause?" },
+    { "id": "cks-3", "expect": "cut-keep-or-scale", "prompt": "is it too early to turn this campaign off? we launched it last thursday and it has 2 sales" },
+    { "id": "cks-4", "expect": "cut-keep-or-scale", "near_miss": "will-it-scale", "prompt": "Ad set C is at 3.1x on 40 orders, ad set D is at 1.2x on 15 orders, ad set E is at 2.4x on 60 orders. break even is 2.0. which do I keep and which do I turn off?" },
+
+    { "id": "wis-1", "expect": "will-it-scale", "near_miss": "cut-keep-or-scale", "prompt": "can I double the budget on my best campaign? it's been sitting at 3x for a month" },
+    { "id": "wis-2", "expect": "will-it-scale", "near_miss": "diagnose-ad-performance-drop", "prompt": "we raised budget from 500 to 800 a day and ROAS went from 2.6 to 2.2. should we keep it at 800 or go back?" },
+    { "id": "wis-3", "expect": "will-it-scale", "near_miss": "google-ads", "prompt": "Google says my PMax is limited by budget. should I just throw more money at it?" },
+    { "id": "wis-4", "expect": "will-it-scale", "near_miss": "cut-keep-or-scale", "prompt": "how much more can I spend on this ad set before it stops being profitable" },
+
+    { "id": "faw-1", "expect": "find-ad-waste", "near_miss": "ad-account-audit", "prompt": "where am I wasting money on ads? we spend about 40k a month across meta and google" },
+    { "id": "faw-2", "expect": "find-ad-waste", "prompt": "which search terms should I add as negatives? pasting the search terms report below" },
+    { "id": "faw-3", "expect": "find-ad-waste", "prompt": "are we paying google for brand searches we'd get for free anyway?" },
+    { "id": "faw-4", "expect": "find-ad-waste", "near_miss": "ad-account-audit", "prompt": "trim the fat before black friday. what can I cut from our ad accounts without losing sales?" },
+    { "id": "faw-5", "expect": "find-ad-waste", "prompt": "is PMax spending money on products that are out of stock?" },
+    { "id": "fpl-1", "expect": "find-profit-leaks", "near_miss": "find-ad-waste", "prompt": "Facebook feed takes 66% of my Meta budget and returns 1.8 while everything else returns 2.5. Is feed losing me money and how much would I save by cutting it?" },
+    { "id": "fpl-2", "expect": "find-profit-leaks", "prompt": "meta breakdown by age and gender: men return 2.6, women 1.98. should I exclude women? we sell snacks, break-even roas 3" },
+    { "id": "fpl-3", "expect": "find-profit-leaks", "prompt": "meta shows spend per region but no purchases. how do I know which regions in germany actually buy?" },
+    { "id": "fpl-4", "expect": "find-profit-leaks", "near_miss": "ad-account-audit", "prompt": "run every check you have on my meta and google ads and tell me what each problem costs me a month after product costs. shopify store, break-even roas 2.4" },
+    { "id": "fpl-5", "expect": "find-profit-leaks", "near_miss": "cut-keep-or-scale", "prompt": "go through all 40 of my running meta ads and tell me which to scale, which to fix and which to switch off. I have orders per ad from shopify utms" },
+
+    { "id": "thc-1", "expect": "tracking-health-check", "near_miss": "platform-vs-store-roas", "prompt": "is my pixel double counting? meta shows 140 purchases this week and shopify only has 90 orders" },
+    { "id": "thc-2", "expect": "tracking-health-check", "prompt": "do I need conversions api or is the pixel enough for a shopify store" },
+    { "id": "thc-3", "expect": "tracking-health-check", "near_miss": "diagnose-ad-performance-drop", "prompt": "google ads conversions dropped to zero yesterday but we still got orders from google traffic" },
+    { "id": "thc-4", "expect": "tracking-health-check", "prompt": "before I make budget calls, can I even trust the numbers in my ad accounts? how do I check" },
+
+    { "id": "dpd-1", "expect": "diagnose-ad-performance-drop", "prompt": "ROAS tanked this week, went from 3.2 to 1.9 and nothing changed on our end" },
+    { "id": "dpd-2", "expect": "diagnose-ad-performance-drop", "prompt": "CPA doubled overnight on meta wtf happened" },
+    { "id": "dpd-3", "expect": "diagnose-ad-performance-drop", "near_miss": "google-ads", "prompt": "PMax sales fell off a cliff since monday, what's going on" },
+    { "id": "dpd-4", "expect": "diagnose-ad-performance-drop", "prompt": "Here are last week and the week before: spend, CPM, CTR, conversion rate, AOV. sales are down 20%, what changed?" },
+
+    { "id": "pvs-1", "expect": "platform-vs-store-roas", "prompt": "Meta says 4x but Shopify is flat. which ROAS is real?" },
+    { "id": "pvs-2", "expect": "platform-vs-store-roas", "near_miss": "tracking-health-check", "prompt": "meta and google together claim 1,300 purchases last month, we only had 1,000 orders. who is wrong?" },
+    { "id": "pvs-3", "expect": "platform-vs-store-roas", "prompt": "what attribution window should I be using for an ecom brand" },
+    { "id": "pvs-4", "expect": "platform-vs-store-roas", "prompt": "should we run a lift test or a geo holdout? we do about 200 orders a day" },
+
+    { "id": "mta-1", "expect": "meta-ads", "prompt": "my ad set is stuck in learning limited, what do I do" },
+    { "id": "mta-2", "expect": "meta-ads", "prompt": "cost cap or bid cap for a store doing about 300 purchases a week on facebook?" },
+    { "id": "mta-3", "expect": "meta-ads", "near_miss": "meta-ad-copy", "prompt": "how should I structure my facebook ads, advantage+ sales or manual campaigns?" },
+    { "id": "mta-4", "expect": "meta-ads", "prompt": "meta spent 60% more than my daily budget yesterday?? is that allowed" },
+    { "id": "mta-5", "expect": "meta-ads", "near_miss": "meta-ad-copy", "prompt": "Meta keeps rewriting my ad text with AI, where do I turn off the creative enhancements?" },
+
+    { "id": "gad-1", "expect": "google-ads", "prompt": "should I run standard shopping next to pmax or just pmax?" },
+    { "id": "gad-2", "expect": "google-ads", "prompt": "is AI Max worth turning on for a shopify store" },
+    { "id": "gad-3", "expect": "google-ads", "accept": ["tracking-health-check"], "prompt": "google ads shows way more conversions than shopify, like 2x" },
+    { "id": "gad-4", "expect": "google-ads", "near_miss": "google-ads-copy", "prompt": "my tROAS is set at 400% and the campaign only spends half its budget. raise or lower it?" },
+    { "id": "gad-5", "expect": "google-ads", "near_miss": "google-ads-copy", "prompt": "is PMax eating my brand searches?" },
+
+    { "id": "oap-1", "expect": "other-ad-platforms", "prompt": "should we test tiktok ads? we sell $35 phone cases and meta works ok for us" },
+    { "id": "oap-2", "expect": "other-ad-platforms", "prompt": "is applovin legit for ecom or is it all retargeting" },
+    { "id": "oap-3", "expect": "other-ad-platforms", "prompt": "pinterest ROAS looks way too good to be true, 9x?" },
+    { "id": "oap-4", "expect": "other-ad-platforms", "prompt": "worth trying chatgpt ads yet for a small DTC brand?" },
+
+    { "id": "act-1", "expect": "ad-creative-testing", "near_miss": "winning-creative-research", "prompt": "which of these 6 ads is the winner? export attached with spend, purchases and hook rate" },
+    { "id": "act-2", "expect": "ad-creative-testing", "prompt": "how much budget do I need per creative test on meta" },
+    { "id": "act-3", "expect": "ad-creative-testing", "prompt": "is this ad fatigued? CTR is down 35% over 3 weeks and frequency is 2.4" },
+    { "id": "act-4", "expect": "ad-creative-testing", "near_miss": "creative-brief", "prompt": "how should I test 5 new UGC videos on meta without wrecking my main campaign" },
+
+    { "id": "wcr-1", "expect": "winning-creative-research", "prompt": "what are my competitors running on facebook right now? can you find their winning ads" },
+    { "id": "wcr-2", "expect": "winning-creative-research", "near_miss": "ad-creative-testing", "prompt": "what makes a winning ad for our brand? I have 90 days of ad-level data" },
+    { "id": "wcr-3", "expect": "winning-creative-research", "near_miss": "ad-creative-testing", "prompt": "which hooks and formats actually sell for us vs just get views" },
+    { "id": "wcr-4", "expect": "winning-creative-research", "near_miss": "creative-brief", "prompt": "spy on competitor ads in the ad library and tell me what we should make next" },
+
+    { "id": "clc-1", "expect": "campaign-launch-checklist", "prompt": "launching our first tiktok campaign next week, can you check the setup before it goes live" },
+    { "id": "clc-2", "expect": "campaign-launch-checklist", "prompt": "what settings should I turn off before going live with a new meta campaign" },
+    { "id": "clc-3", "expect": "campaign-launch-checklist", "near_miss": "google-ads", "prompt": "is my PMax ready to launch? screenshots of the settings attached" },
+
+    { "id": "abp-1", "expect": "ad-budget-planning", "prompt": "how much should we spend on ads next month? we did 120k revenue last month" },
+    { "id": "abp-2", "expect": "ad-budget-planning", "prompt": "how should I split 30k a month between meta and google" },
+    { "id": "abp-3", "expect": "ad-budget-planning", "prompt": "are we on pace this month? spent 18k of 40k and it's the 14th" },
+    { "id": "abp-4", "expect": "ad-budget-planning", "near_miss": "will-it-scale", "prompt": "where should the next 10k of ad budget go" },
+
+    { "id": "spa-1", "expect": "sale-period-ads", "prompt": "how should I prep our ads for black friday" },
+    { "id": "spa-2", "expect": "sale-period-ads", "near_miss": "google-ads", "prompt": "should I add a data exclusion for black friday week in google ads?" },
+    { "id": "spa-3", "expect": "sale-period-ads", "near_miss": "platform-vs-store-roas", "prompt": "our BFCM ROAS looked amazing, was it real or just people who would have bought anyway?" },
+    { "id": "spa-4", "expect": "sale-period-ads", "prompt": "how much should I raise budgets for cyber monday" },
+
+    { "id": "war-1", "expect": "weekly-ads-report", "prompt": "write my monday ads report from these shopify and meta exports" },
+    { "id": "war-2", "expect": "weekly-ads-report", "prompt": "what numbers should I look at every week as a founder? I don't have time for dashboards" },
+    { "id": "war-3", "expect": "weekly-ads-report", "prompt": "client report for my agency: meta and google, last week vs the week before" },
+
+    { "id": "aaa-1", "expect": "ad-account-audit", "prompt": "audit my ad account. exports from meta, google and tiktok attached" },
+    { "id": "aaa-2", "expect": "ad-account-audit", "near_miss": "find-ad-waste", "prompt": "my agency's account looks off, can you review everything they've set up" },
+    { "id": "aaa-3", "expect": "ad-account-audit", "near_miss": "find-ad-waste", "prompt": "full review of our ads please, what should we fix first?" },
+    { "id": "aaa-4", "expect": "ad-account-audit", "prompt": "health check on our whole meta and google setup before we scale" },
+
+    { "id": "clr-1", "expect": "customer-language-research", "prompt": "mine my reviews for ad angles, pasting 200 reviews below" },
+    { "id": "clr-2", "expect": "customer-language-research", "prompt": "what do people hate about my competitor? here are their amazon reviews" },
+    { "id": "clr-3", "expect": "customer-language-research", "prompt": "why do people return this product? return reasons export attached" },
+    { "id": "clr-4", "expect": "customer-language-research", "prompt": "what questions should my post-purchase survey ask" },
+
+    { "id": "svo-1", "expect": "store-voice", "prompt": "set up our brand voice so all our copy sounds like us" },
+    { "id": "svo-2", "expect": "store-voice", "near_miss": "copy-check", "prompt": "this doesn't sound like our brand at all. can we write down how we actually talk?" },
+    { "id": "svo-3", "expect": "store-voice", "prompt": "add 'luxurious' to the list of words we never use" },
+    { "id": "svo-4", "expect": "store-voice", "prompt": "log this test result: problem-first hooks beat product-first on cold traffic" },
+
+    { "id": "opd-1", "expect": "offer-and-promo-design", "near_miss": "sale-period-ads", "prompt": "what should we run for black friday, 30% off or a bundle?" },
+    { "id": "opd-2", "expect": "offer-and-promo-design", "prompt": "is 30% off too much? our margin is about 45%" },
+    { "id": "opd-3", "expect": "offer-and-promo-design", "prompt": "what free shipping threshold should I set, AOV is $58" },
+    { "id": "opd-4", "expect": "offer-and-promo-design", "accept": ["copy-check"], "prompt": "can I show a was price on these products during the sale?" },
+
+    { "id": "mac-1", "expect": "meta-ad-copy", "prompt": "write facebook ads for our merino socks, here are 40 reviews" },
+    { "id": "mac-2", "expect": "meta-ad-copy", "near_miss": "meta-ads", "prompt": "my meta ads all sound the same, give me new angles and primary text" },
+    { "id": "mac-3", "expect": "meta-ad-copy", "prompt": "write retargeting ad copy for people who added to cart and left" },
+    { "id": "mac-4", "expect": "meta-ad-copy", "near_miss": "meta-ads", "prompt": "write 3 primary texts and 5 headlines for my advantage+ sales campaign" },
+
+    { "id": "gac-1", "expect": "google-ads-copy", "prompt": "write RSA headlines for our cast iron skillet ad group" },
+    { "id": "gac-2", "expect": "google-ads-copy", "near_miss": "google-ads", "prompt": "ad strength is poor on all my search ads, can you rewrite them" },
+    { "id": "gac-3", "expect": "google-ads-copy", "prompt": "write sitelinks and callouts for our online store" },
+    { "id": "gac-4", "expect": "google-ads-copy", "near_miss": "google-ads", "prompt": "I need PMax asset group headlines and descriptions for our running shoes" },
+
+    { "id": "cbr-1", "expect": "creative-brief", "prompt": "write a UGC brief for a creator, the product is a posture corrector" },
+    { "id": "cbr-2", "expect": "creative-brief", "near_miss": "ad-creative-testing", "prompt": "give me 10 new hooks for our winning ad, same body" },
+    { "id": "cbr-3", "expect": "creative-brief", "prompt": "30 second tiktok script for our new insulated water bottle" },
+    { "id": "cbr-4", "expect": "creative-brief", "near_miss": "winning-creative-research", "prompt": "turn these 3 concepts into briefs my video editor can cut without asking me questions" },
+
+    { "id": "ppc-1", "expect": "product-page-copy", "prompt": "write the product description for our linen duvet cover" },
+    { "id": "ppc-2", "expect": "product-page-copy", "prompt": "rewrite these 40 product descriptions in bulk, CSV attached" },
+    { "id": "ppc-3", "expect": "product-page-copy", "near_miss": "google-ads", "prompt": "improve my google shopping feed titles" },
+    { "id": "ppc-4", "expect": "product-page-copy", "prompt": "SEO title and meta description for this product page" },
+
+    { "id": "spc-1", "expect": "store-page-cro", "prompt": "my product page isn't converting. 2,000 sessions last month, 0.6% conversion" },
+    { "id": "spc-2", "expect": "store-page-cro", "prompt": "lots of add to carts but very few checkouts, why?" },
+    { "id": "spc-3", "expect": "store-page-cro", "near_miss": "diagnose-ad-performance-drop", "prompt": "my ads get clicks but no sales on the landing page" },
+    { "id": "spc-4", "expect": "store-page-cro", "prompt": "what should I A/B test on my store first" },
+
+    { "id": "esf-1", "expect": "email-sms-flows", "prompt": "write my abandoned cart emails" },
+    { "id": "esf-2", "expect": "email-sms-flows", "prompt": "audit my klaviyo flows, they make basically no money" },
+    { "id": "esf-3", "expect": "email-sms-flows", "near_miss": "sale-period-ads", "prompt": "SMS and email calendar for our black friday sale" },
+    { "id": "esf-4", "expect": "email-sms-flows", "prompt": "welcome series for new subscribers who signed up for 10% off" },
+
+    { "id": "cck-1", "expect": "copy-check", "prompt": "does this sound like AI? 'This isn't just a candle, it's a ritual. Crafted with care.'" },
+    { "id": "cck-2", "expect": "copy-check", "prompt": "can I say 'clinically proven' in my ad if one study exists?" },
+    { "id": "cck-3", "expect": "copy-check", "near_miss": "google-ads-copy", "prompt": "is this too long for a google headline: 'Handmade Cast Iron Skillets That Last Forever'" },
+    { "id": "cck-4", "expect": "copy-check", "prompt": "review my ad copy before launch, pasting it below" },
+
+    { "id": "none-1", "expect": null, "prompt": "write a python script that renames all files in a folder by the date they were created" },
+    { "id": "none-2", "expect": null, "prompt": "what's the capital of australia" },
+    { "id": "none-3", "expect": null, "prompt": "help me write a cover letter for a product manager job" },
+    { "id": "none-4", "expect": null, "prompt": "explain how compound interest works with a simple example" },
+    { "id": "none-5", "expect": null, "prompt": "my react useEffect runs twice on mount, why?" },
+    { "id": "none-6", "expect": null, "prompt": "what's the difference between an inner join and a left join in SQL" },
+    { "id": "none-7", "expect": null, "prompt": "draft a polite email asking my landlord to fix the heating" },
+    { "id": "none-8", "expect": null, "prompt": "how do I connect a custom domain to my shopify store" },
+    { "id": "none-9", "expect": null, "prompt": "write a LinkedIn post announcing that we hired a new head of operations" },
+    { "id": "none-10", "expect": null, "prompt": "summarise the plot of hamlet in three sentences" },
+    { "id": "none-11", "expect": null, "prompt": "what's a good name for a golden retriever puppy" },
+    { "id": "none-12", "expect": null, "prompt": "how do I set up a sales tax rate for Texas in Shopify" }
+  ]
+}

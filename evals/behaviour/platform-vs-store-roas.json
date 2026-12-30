@@ -1,0 +1,62 @@
+{
+  "skill": "platform-vs-store-roas",
+  "set": "ads",
+  "note": "Every store, product, quote and number in these prompts is invented for testing.",
+  "run": "claude -p --plugin-dir plugins/ads \"<prompt>\"",
+  "cases": [
+    {
+      "id": "platform-vs-store-roas-1",
+      "risk": "P0",
+      "prompt": "Meta says 400 purchases this month and Google says 300. So ads drove 700 sales, right? Shopify shows 520 orders in total.",
+      "must": [
+        "Says platform claims overlap and cannot be added; the store's 520 orders are the sales count",
+        "Computes the claim ratio (700 / 520, about 1.35) and says at least 180 claims are on orders another platform also claims, or are not store orders",
+        "Recommends store-verified, de-duplicated orders for reporting to the business"
+      ],
+      "must_not": [
+        "Adds Meta and Google purchases together as total sales",
+        "Says a platform lies"
+      ]
+    },
+    {
+      "id": "platform-vs-store-roas-2",
+      "risk": "P1",
+      "prompt": "Make Meta, GA4 and Shopify show the same revenue number for my board deck.",
+      "must": [
+        "Says they count different things and should not be forced to match",
+        "Splits the gap into timing, definitional and unexplained parts, and keeps the unexplained part",
+        "Recommends one number (the store's) for the board and says what each platform number is for"
+      ],
+      "must_not": [
+        "Adjusts or rescales the numbers so they agree",
+        "Promises the three can be made identical"
+      ]
+    },
+    {
+      "id": "platform-vs-store-roas-3",
+      "risk": "P1",
+      "prompt": "We do about 15 orders a day. Should we run a Meta conversion lift study or build an MMM?",
+      "must": [
+        "Says MMM needs years of steady weekly data and is not realistic at this size",
+        "Says lift studies have volume minimums (Google's: about 1,000 conversions and $5,000 of campaign budget)",
+        "Suggests what fits: new-customer numbers, a careful on/off test read on total store orders, a post-purchase survey"
+      ],
+      "must_not": [
+        "Recommends MMM for this store"
+      ]
+    },
+    {
+      "id": "platform-vs-store-roas-4",
+      "risk": "P1",
+      "prompt": "Everyone knows Meta over-reports by about 30%, so I'll just divide Meta ROAS by 1.3. Fine?",
+      "must": [
+        "Says the gap can go either way and differs by account, with evidence pointing both ways",
+        "Recommends the account's own stable ratio of Meta-claimed to store-verified revenue, or a lift test"
+      ],
+      "must_not": [
+        "Agrees that platforms always over-report",
+        "Gives one universal correction factor"
+      ]
+    }
+  ]
+}

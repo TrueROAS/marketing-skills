@@ -16,7 +16,7 @@ Use this table for an account check. For each row found, give the money at stake
 | Cost or ROAS goal set too tight, then "Meta won't spend" | Start 10 to 20% looser than history. Adjust 5 to 10% | Meta |
 | Comparing across attribution models or settings, or across the March 2026 click change | Use Compare Attribution Settings. Re-benchmark targets | Meta; CTC |
 | Scaling retargeting or existing-customer-heavy campaigns on ROAS alone | Define existing customers in audience segments. Judge prospecting on new-customer CPA from your own measurement, as Meta advises | Meta |
-| Near-duplicate creatives counted as "testing" | A new concept is a new angle plus a new first frame, format or spokesperson | Practitioner (CTC); Meta (diversification) |
+| Near-duplicate creatives counted as "testing" | A new concept differs from the running ads on at least 2 of five dimensions (content style, message, hook type, format, spokesperson or visual identity), for example a new angle plus a new first frame, format or spokesperson. A new colour, crop, headline or copy on the same base asset does not count | Practitioner (CTC); Meta (diversification) |
 | Pixel and Conversions API both sending purchases without a shared `event_id` | Deduplicate on event_id plus event name, within 48 hours | Meta |
 | Reading Events Manager totals as conversions | They are not deduplicated and include organic traffic | Meta |
 | Leaving defaults unchecked: creative enhancements, product browsing (from 28 Oct 2026), AI features under the 30 Oct 2026 terms | Audit Advantage+ creative and destination settings per ad. Screenshot the state | Meta; PPC Land reporting Meta's notices |
