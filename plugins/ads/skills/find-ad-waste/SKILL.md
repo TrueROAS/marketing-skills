@@ -134,7 +134,7 @@ Every item gets a point figure and a floor per 30 days (math): scale the window 
 3. Then effort: minutes before days, reversible before irreversible. Do the spend-that-cannot-sell fixes in the same sitting.
 4. One significant change per campaign or ad set per evaluation window, so each result stays readable.
 
-Each fix is a plan line: change, expected result, rollback condition set before the change, check date. Example: "Add 25 exact negatives to non-brand Search. Expected: about $4,500 less spend per 30 days, orders unchanged (those terms had none). Roll back any negative that matches a term with a conversion in the last 90 days. Check in 14 days."
+Each fix is a plan line: change, expected result, rollback condition set before the change, check date. Example: "Add 25 exact negatives to non-brand Search. Expected: about \$4,500 less spend per 30 days, orders unchanged (those terms had none). Roll back any negative that matches a term with a conversion in the last 90 days. Check in 14 days."
 
 ## Step 7. How to answer
 
@@ -170,17 +170,17 @@ Never invent a cut line, a count or a typical saving (for example "pause below 1
 
 ## Worked example (made-up numbers)
 
-> Break-even ROAS 2.5x (contribution margin 40%), net AOV $100, so break-even CPA is $40. Window: the 30 complete days ending 3 days ago.
+> Break-even ROAS 2.5x (contribution margin 40%), net AOV \$100, so break-even CPA is \$40. Window: the 30 complete days ending 3 days ago.
 >
-> 1. **Counting.** Google's tag purchase and "GA4 purchase" are both Primary. $20,000 of Google spend is steered by doubled values. Fix first, High.
-> 2. **Search terms.** 25 non-brand terms with zero conversions, each over $120 (3x break-even CPA), $4,500 in total. Zero rows survive the doubling. Point $4,500, floor $4,500 - 25 x $120 = $1,500. Waste, High.
-> 3. **Meta.** A prospecting campaign on campaign budget: $10,000 spend, 150 store-verified orders, $15,000 net (1.5x). High end 1.5 x 1.17 (the factor for 150 orders) = 1.76x, below 2.5x. Point $10,000 x (1 - 1.5/2.5) = $4,000, floor $10,000 x (1 - 1.76/2.5) = about $3,000. Waste, High.
-> 4. **Out of stock.** 14 items took $1,800 of PMax spend while sold out. Point and floor $1,800. Waste, High.
-> 5. **Microsoft Search on Audience Network.** The publisher report shows $1,200 there; store data can't split those visits out. Up to $1,200, Medium. Fix setting: ad distribution "Microsoft sites and select traffic".
-> 6. **Brand search.** $3,000, ads take 70% of brand clicks, the site ranks first organically. Up to $3,000, Low. Test a CPC cap for 4 weeks.
-> 7. **Ad D.** $200, 2 orders, 1.0x; high end 3.6x. Not waste: too early, look again at 20 orders.
+> 1. **Counting.** Google's tag purchase and "GA4 purchase" are both Primary. \$20,000 of Google spend is steered by doubled values. Fix first, High.
+> 2. **Search terms.** 25 non-brand terms with zero conversions, each over \$120 (3x break-even CPA), \$4,500 in total. Zero rows survive the doubling. Point \$4,500, floor \$4,500 - 25 x \$120 = \$1,500. Waste, High.
+> 3. **Meta.** A prospecting campaign on campaign budget: \$10,000 spend, 150 store-verified orders, \$15,000 net (1.5x). High end 1.5 x 1.17 (the factor for 150 orders) = 1.76x, below 2.5x. Point \$10,000 x (1 - 1.5/2.5) = \$4,000, floor \$10,000 x (1 - 1.76/2.5) = about \$3,000. Waste, High.
+> 4. **Out of stock.** 14 items took \$1,800 of PMax spend while sold out. Point and floor \$1,800. Waste, High.
+> 5. **Microsoft Search on Audience Network.** The publisher report shows \$1,200 there; store data can't split those visits out. Up to \$1,200, Medium. Fix setting: ad distribution "Microsoft sites and select traffic".
+> 6. **Brand search.** \$3,000, ads take 70% of brand clicks, the site ranks first organically. Up to \$3,000, Low. Test a CPC cap for 4 weeks.
+> 7. **Ad D.** \$200, 2 orders, 1.0x; high end 3.6x. Not waste: too early, look again at 20 orders.
 >
-> **Verdict:** about $10,300 a month confirmed (at least about $6,300), up to $4,200 more unproven. Fix Google's counting today; add the negatives, exclude the sold-out items and cut the Meta campaign in the same session.
+> **Verdict:** about \$10,300 a month confirmed (at least about \$6,300), up to \$4,200 more unproven. Fix Google's counting today; add the negatives, exclude the sold-out items and cut the Meta campaign in the same session.
 
 ## Tools that help
 

@@ -145,10 +145,10 @@ Next step: Google recommends at least 2 RSAs with Good or Excellent Ad Strength 
 
 ## 14. Worked example (made-up store and numbers)
 
-> Non-brand ad group "12-inch cast iron skillet". Landing page shows $89, free US shipping over $75, 30-day free returns, ships in 1 business day, 4.8 stars from 1,240 reviews. Made in Ohio, pre-seasoned, milled cooking surface.
+> Non-brand ad group "12-inch cast iron skillet". Landing page shows \$89, free US shipping over \$75, 30-day free returns, ships in 1 business day, 4.8 stars from 1,240 reviews. Made in Ohio, pre-seasoned, milled cooking surface.
 >
-> Paths: cast-iron (9) / 12-inch (7). Callouts: "Free Shipping Over $75" (22), "Pre-Seasoned" (12), "30-Day Free Returns" (19), "Made in Ohio" (12).
-> Sitelink: "Shipping and Returns" (20), lines "Free over $75, 30-day returns" (29) and "Ships in 1 business day" (23).
+> Paths: cast-iron (9) / 12-inch (7). Callouts: "Free Shipping Over \$75" (22), "Pre-Seasoned" (12), "30-Day Free Returns" (19), "Made in Ohio" (12).
+> Sitelink: "Shipping and Returns" (20), lines "Free over \$75, 30-day returns" (29) and "Ships in 1 business day" (23).
 >
 > | Headline | Job | Characters |
 > |---|---|---|
@@ -158,13 +158,13 @@ Next step: Google recommends at least 2 RSAs with Good or Excellent Ad Strength 
 > | Smooth Milled Cooking Surface | Difference | 29 |
 > | Made in Ohio Cast Iron | Difference | 22 |
 > | Rated 4.8 by 1,240 Cooks | Proof | 24 |
-> | $89, Free US Shipping | Offer | 21 |
+> | \$89, Free US Shipping | Offer | 21 |
 > | 30-Day Free Returns | Risk | 19 |
 > | Shop the 12-Inch Skillet | Call to action | 24 |
 > | Cast Iron Pans | Short query echo | 14 |
 >
 > Description: "Pre-seasoned 12-inch skillet with a smooth milled surface. Eggs slide off from day one." (87)
-> Description: "Free US shipping on orders over $75 and free 30-day returns. Ships in 1 business day." (85)
+> Description: "Free US shipping on orders over \$75 and free 30-day returns. Ships in 1 business day." (85)
 > Pins: none. Open item: "Eggs slide off from day one" needs the merchant's sign-off as a product claim `[NEED: merchant confirms]`.
 
 ## References

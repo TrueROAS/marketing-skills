@@ -125,11 +125,11 @@ Copy rewrites go to `product-page-copy`, offer changes to `offer-and-promo-desig
 
 ## 11. Worked example (made-up store and numbers)
 
-> Linen bedding store, last 30 days, store analytics. Mobile: 18,000 product page sessions, 4.0% add to cart, 48% of carts reach checkout, 70% of checkouts order. Desktop: 6,000 sessions, 7.5% add to cart. AOV $140, contribution margin 40%.
+> Linen bedding store, last 30 days, store analytics. Mobile: 18,000 product page sessions, 4.0% add to cart, 48% of carts reach checkout, 70% of checkouts order. Desktop: 6,000 sessions, 7.5% add to cart. AOV \$140, contribution margin 40%.
 >
 > **Verdict:** mobile add to cart is about half of desktop's; the product page on phones is the leak. Tracking matches store orders and stock is full, so it is the page. On a phone, the size guide sits below 4 screens of photos, and 11 of 30 recent 3-star reviews say the duvet cover "runs small".
 >
-> **Fix 1:** size guide link next to the size selector, plus one line on fit in the customers' words. Money at stake (math, assumption of 5% to 15% relative lift on mobile add to cart): 18,000 x 4.0% x 0.05 to 0.15 x 48% x 70% x $140 x 40% = about $680 to $2,030 a month. Effort small. Ship: missing information.
+> **Fix 1:** size guide link next to the size selector, plus one line on fit in the customers' words. Money at stake (math, assumption of 5% to 15% relative lift on mobile add to cart): 18,000 x 4.0% x 0.05 to 0.15 x 48% x 70% x \$140 x 40% = about \$680 to \$2,030 a month. Effort small. Ship: missing information.
 > **Fix 2:** move two fit-related reviews next to the price (proof score from 3 to 6 of 8). Ship.
 > **Fix 3:** new mobile headline. Judgment call; 18,000 sessions a month cannot read a 10% lift in a reasonable time, so ship after fixes 1 and 2 have been read, not alongside them.
 >

@@ -57,7 +57,7 @@ Unit traps to check before comparing anything:
 
 ## 3. Step 2: Filter competitor ads for scale, not age
 
-**Myth: "an ad running 30+ days is a proven winner."** No validation of any "X days = winner" rule was found. In Motion's data, 38% to 46% of creatives kept spending for 28+ days without becoming spend winners. Math on Motion's figures: among ads still spending at day 28, at most about 7% (accounts under $10k a month) to 17 or 18% (the largest tiers) were spend winners, and that is an upper bound. Read age as "not a fast loser", nothing more.
+**Myth: "an ad running 30+ days is a proven winner."** No validation of any "X days = winner" rule was found. In Motion's data, 38% to 46% of creatives kept spending for 28+ days without becoming spend winners. Math on Motion's figures: among ads still spending at day 28, at most about 7% (accounts under \$10k a month) to 17 or 18% (the largest tiers) were spend winners, and that is an upper bound. Read age as "not a fast loser", nothing more.
 
 Signs of scale (our inference, not validated, so label the list that way):
 1. EU reach shown in Meta Ad Library: a real magnitude.
@@ -97,8 +97,8 @@ Competitor ads carry no purchase data. They show what exists and what repeats. O
 2. **Cost per purchase with its range.** Purchase counts are noisy. Math, 95% range of the true count (exact Poisson): 10 seen means 4.8 to 18.4; 50 means 37.1 to 65.9; 100 means 81.4 to 121.6; 200 means 173.2 to 229.7. CPA range = spend / upper to spend / lower. Spreadsheet formulas: `references/tagging-and-cohorts.md`.
 3. **Compare like with like.** Same attribution setting, overlapping dates, same optimization event, same season. A group that ran mostly in a sale week is compared with sale-week ads only.
 4. **Verdict per group.** "Better" only when its whole CPA range beats the other group's range or the target. "Worse" when even its optimistic end misses the target. Otherwise "no difference yet". Math: to tell two groups apart at a 2x cost gap, each needs about 33 purchases (16 / (ln R)²). Small accounts compare two or three big tags (angle, format, spokesperson), never fourteen.
-5. **Hook rate, hold rate and CTR explain, they never select.** Vendor data (Biddy, 479 Meta video ads, $10.1M): the top hook-rate quartile had about 1.5x the CTR and about 1.4x the CPM, and "didn't have a lower cost per purchase". Use them to find where a group leaks. Motion's help center heuristic (vendor): a high "convert" score with a low "hook" score means keep the body and write new hooks.
-6. **Spend share is Meta's forecast, not a result.** Motion defines a "winner" as 10x the account's median spend and at least $500, and says a spend winner can still lose money. Meta also groups look-alike ads, so spend can pile onto one member of a family. Use share of spend / share of ads only as a "what Meta likes" signal.
+5. **Hook rate, hold rate and CTR explain, they never select.** Vendor data (Biddy, 479 Meta video ads, \$10.1M): the top hook-rate quartile had about 1.5x the CTR and about 1.4x the CPM, and "didn't have a lower cost per purchase". Use them to find where a group leaks. Motion's help center heuristic (vendor): a high "convert" score with a low "hook" score means keep the body and write new hooks.
+6. **Spend share is Meta's forecast, not a result.** Motion defines a "winner" as 10x the account's median spend and at least \$500, and says a spend winner can still lose money. Meta also groups look-alike ads, so spend can pile onto one member of a family. Use share of spend / share of ads only as a "what Meta likes" signal.
 7. **Never tested is not lost.** An ad that got under about 1% of its ad set's spend in its first two weeks was never tested (the 1% is a starting point, not a platform rule). Leave it out of a group's results and out of any win rate.
 8. **In-platform comparisons are not clean experiments.** Meta shows each ad to a different mix of people (Study: Braun and Schwartz, Journal of Marketing 2024; Study with Meta authors: imbalance across 181,890 A/B tests, none in 3,204 lift tests). A result means "this ad as Meta delivered it". A causal answer about a format (creator vs brand, video vs static) needs a lift test.
 9. **New customers.** If the store splits orders into new and returning, show each group's new-customer share. A group that wins on returning buyers is a retention ad, not a prospecting winner.
@@ -146,7 +146,7 @@ Say each correction once, plainly, when it comes up. Full table: `references/myt
 | New format, same angle (video to static, demo to testimonial) | The message works; reach placements the format misses |
 | New spokesperson, same script | Freshness, or a partnership ad from a creator's handle |
 
-**Volume sized to spend.** Motion's data, creatives tested per week by monthly Meta spend: under $10k, 2.8; $10k to $50k, 4.1; $50k to $200k, 6.6; $200k to $1M, 11.2; over $1M, 18.8. That is association, not cause. Math: at about a 5% hit rate, one winner takes about 20 launches.
+**Volume sized to spend.** Motion's data, creatives tested per week by monthly Meta spend: under \$10k, 2.8; \$10k to \$50k, 4.1; \$50k to \$200k, 6.6; \$200k to \$1M, 11.2; over \$1M, 18.8. That is association, not cause. Math: at about a 5% hit rate, one winner takes about 20 launches.
 
 Write each brief as a card. For the script, hooks and on-screen text, hand the card to the `creative-brief` skill in the copy set if installed.
 
@@ -173,19 +173,19 @@ Read date: <date>. Kill rule: no purchase after 3x target CPA
 
 ## 10. Worked example (made-up numbers)
 
-> **Example only. All numbers are invented.** A sock brand, Meta only, last 90 days, 7-day click, target CPA $40.
+> **Example only. All numbers are invented.** A sock brand, Meta only, last 90 days, 7-day click, target CPA \$40.
 >
 > | Group (format) | Ads | Spend | Purchases | CPA | 95% range | Hook rate |
 > |---|---|---|---|---|---|---|
-> | Founder demo | 6 | $21,000 | 600 | $35 | $32 to $38 | 22% |
-> | Customer testimonial | 9 | $15,000 | 340 | $44 | $40 to $49 | 31% |
-> | Offer-first static (80% of spend in the sale week) | 5 | $9,000 | 200 | $45 | $39 to $52 | n/a |
-> | Unboxing | 4 | $3,000 | 50 | $60 | $46 to $81 | 27% |
-> | Never tested (under 1% of ad set spend) | 7 | $300 | 3 | left out | | |
+> | Founder demo | 6 | \$21,000 | 600 | \$35 | \$32 to \$38 | 22% |
+> | Customer testimonial | 9 | \$15,000 | 340 | \$44 | \$40 to \$49 | 31% |
+> | Offer-first static (80% of spend in the sale week) | 5 | \$9,000 | 200 | \$45 | \$39 to \$52 | n/a |
+> | Unboxing | 4 | \$3,000 | 50 | \$60 | \$46 to \$81 | 27% |
+> | Never tested (under 1% of ad set spend) | 7 | \$300 | 3 | left out | | |
 >
 > Account median hook rate 26%. Competitors: 160 active ads across 12 brands, 34 with at least one scale signal; 13 of the 34 use a comparison angle, none of the brand's ads do. "No blisters on long runs" appears in 41 of 300 reviews.
 >
-> **Verdict (medium confidence):** founder demos win on money. Their whole range ($32 to $38) beats the target and the testimonial range. Testimonials have the best hook rate and still cost more per purchase. Unboxing lost: even its best case, $46, misses $40. The offer static is judged only against sale-week ads. **Briefs:** (1) iteration, 4 new hooks on the best founder demo using the "no blisters" phrase, body unchanged (own data, high; hook 22% vs 26% median). (2) New concept, comparison angle shot as a side-by-side wear test with a creator (differs on angle, format and spokesperson; competitor signals and reviews, medium). (3) Iteration, the demo's message as a before-and-after static (own data, medium). **Missing:** store-matched orders per ad, so all CPAs are Meta-reported. **Re-check** when each brief has 3x target CPA in spend.
+> **Verdict (medium confidence):** founder demos win on money. Their whole range (\$32 to \$38) beats the target and the testimonial range. Testimonials have the best hook rate and still cost more per purchase. Unboxing lost: even its best case, \$46, misses \$40. The offer static is judged only against sale-week ads. **Briefs:** (1) iteration, 4 new hooks on the best founder demo using the "no blisters" phrase, body unchanged (own data, high; hook 22% vs 26% median). (2) New concept, comparison angle shot as a side-by-side wear test with a creator (differs on angle, format and spokesperson; competitor signals and reviews, medium). (3) Iteration, the demo's message as a before-and-after static (own data, medium). **Missing:** store-matched orders per ad, so all CPAs are Meta-reported. **Re-check** when each brief has 3x target CPA in spend.
 
 ## Tools that help
 

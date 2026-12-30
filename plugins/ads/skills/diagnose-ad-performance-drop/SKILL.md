@@ -100,7 +100,7 @@ Google Search and Shopping: also split impressions into lost impression share (b
 
 Read the change history for the 14 days before the drop.
 
-- **Meta (Meta says):** these restart learning: any change to targeting, creative or optimization event, adding a new ad, pausing an ad set 7 days or more, changing bid strategy. Budget and goal amount changes count only if large ($100 to $1,000 may; $100 to $101 isn't likely). Changing a campaign budget "might cause multiple ad sets ... to reenter the learning phase". Meta also says to wait at least 7 days after changing a goal before evaluating, and may spend up to 75% over a daily budget on some days (7x daily per week), so single days swing.
+- **Meta (Meta says):** these restart learning: any change to targeting, creative or optimization event, adding a new ad, pausing an ad set 7 days or more, changing bid strategy. Budget and goal amount changes count only if large (\$100 to \$1,000 may; \$100 to \$101 isn't likely). Changing a campaign budget "might cause multiple ad sets ... to reenter the learning phase". Meta also says to wait at least 7 days after changing a goal before evaluating, and may spend up to 75% over a daily budget on some days (7x daily per week), so single days swing.
 - **Meta settings moved by Meta:** ad set placement controls removed for Sales, Leads and App promotion (Aug to Oct 2026); some Advantage+ creative enhancements "may be turned on by default".
 - **Google (Google says):** a new bid strategy, a change in campaign composition or a conversion goal change triggers learning, which "never lasts more than 7 days"; performance "typically converges ... within 1 to 2 conversion cycles". Budget and target changes do not trigger learning, but "a major change in targets can have a similarly sized impact on spend or volume". Check auto-applied recommendations.
 - **Google changes by date:** from 17 to 27 Aug 2026, budget-limited Target CPA and Target ROAS campaigns "optimize more consistently toward their set target" instead of beating it (Smarter Ecommerce: the median surplus of about 20% went to about zero). From Sep 2026, broad match settings and automatically created assets were auto-upgraded to AI Max.
@@ -128,14 +128,14 @@ When the cause is a budget increase, take the budget steps and the marginal ROAS
 
 ## 9. Worked example (made-up numbers)
 
-> Meta, 7 complete days each, same weekdays. Spend $10,000 in both weeks.
+> Meta, 7 complete days each, same weekdays. Spend \$10,000 in both weeks.
 >
 > | | Week A | Week B | Ratio B/A |
 > |---|---|---|---|
-> | CPM | $12.50 | $13.75 | 1.10 (cost up) |
+> | CPM | \$12.50 | \$13.75 | 1.10 (cost up) |
 > | Link CTR | 1.50% | 1.425% | 0.95 |
 > | CVR (purchases / link clicks) | 2.5% | 2.0% | 0.80 |
-> | AOV | $100 | $100 | 1.00 |
+> | AOV | \$100 | \$100 | 1.00 |
 > | Purchases | 300 | 207 | |
 > | ROAS | 3.0x | 2.07x | 0.69 |
 >

@@ -38,9 +38,9 @@ Test a new platform only when all five are true. This is a practical order, not 
 
 | Platform | Fits | Don't bother when |
 |---|---|---|
-| TikTok | Products that show value in a short clip; lower AOV (Haus: brands under $50 AOV spend 2.8x more on TikTok, a spend pattern, not ROAS); TikTok Shop sellers | You can't make native vertical video, can't fund $50 a day per campaign, or need last-click payback in week one |
+| TikTok | Products that show value in a short clip; lower AOV (Haus: brands under \$50 AOV spend 2.8x more on TikTok, a spend pattern, not ROAS); TikTok Shop sellers | You can't make native vertical video, can't fund \$50 a day per campaign, or need last-click payback in week one |
 | Pinterest | Considered, planned purchases (Pinterest says 75% of its conversions come more than a week after exposure); deep catalogs (Pinterest recommends 500+ SKUs per ad group) | Small catalog (Pinterest: ad groups under 100 SKUs show 13.6% lower ROAS, its own data), or fewer than about 50 conversions a week for Sales optimization |
-| Snapchat | Young, mobile audiences; visual or trend products (inference only: Snap names no best-fit categories) | You plan $5 a day and expect conversion optimization to work |
+| Snapchat | Young, mobile audiences; visual or trend products (inference only: Snap names no best-fit categories) | You plan \$5 a day and expect conversion optimization to work |
 | AppLovin | DTC and Shopify stores (AppLovin's CEO); diversification for brands already strong on Meta (practitioner); video plus playable creative | You can't supply video plus an interactive or image asset per creative set, or can't check retargeting overlap with new-customer numbers or a holdout |
 | Microsoft Ads | Search demand you already capture on Google; Shopping with a clean feed; Copilot placements | You'd spend mostly on your own brand and judge it on ROAS |
 | Reddit | Products people discuss in subreddits (practitioner); catalog ads (DPA, live since May 2025) | Your creative only works as polished brand ads, or the budget can't reach about 20 optimization events per ad group |
@@ -64,13 +64,13 @@ Every platform above recommends adding the server-side API to the pixel, not rep
 
 | Platform | Budget floor | Learning or minimum data | Edits that hurt |
 |---|---|---|---|
-| TikTok | Campaign over $50 a day, ad group over $20 a day | "About 25 campaign results or 7 days" (Jun 2026 page; older TikTok material and most blogs say 50). Rule of thumb: ad group daily budget about 10x target CPA | Budget changes more often than every 2 days; more than +40% per change during learning, +30% after; GMV Max ROI changed within 3 days |
+| TikTok | Campaign over \$50 a day, ad group over \$20 a day | "About 25 campaign results or 7 days" (Jun 2026 page; older TikTok material and most blogs say 50). Rule of thumb: ad group daily budget about 10x target CPA | Budget changes more often than every 2 days; more than +40% per change during learning, +30% after; GMV Max ROI changed within 3 days |
 | Pinterest | No general minimum; Performance+: daily budget at least 5x the cost-per-result goal | Sales and Leads "perform best with 50+ conversion events per week"; Learning takes "on average two weeks" | Any change during Learning "might reset" it |
-| Snapchat | $5 a day per ad set; Snap's pricing page suggests $20 to $50 (unverified), its e-commerce guide at least $30 | Exploration "4 days or more" and wait for 30 to 50 conversions per ad set (both unverified) | Changes in the first 4 days (Snap's e-commerce guide) |
-| AppLovin | None published; one agency suggests $500 to $2,000 a week | No published web threshold | Adding assets to a live creative set (clone it instead, practitioner) |
+| Snapchat | \$5 a day per ad set; Snap's pricing page suggests \$20 to \$50 (unverified), its e-commerce guide at least \$30 | Exploration "4 days or more" and wait for 30 to 50 conversions per ad set (both unverified) | Changes in the first 4 days (Snap's e-commerce guide) |
+| AppLovin | None published; one agency suggests \$500 to \$2,000 a week | No published web threshold | Adding assets to a live creative set (clone it instead, practitioner) |
 | Microsoft | None found | Maximize Conversions: 30 conversions in 30 days, then about 2 weeks of learning (2023 support answer). PMax: 2 to 4 weeks or 2 to 3 conversion cycles | PMax: budget, bid, goal or asset changes (unverified); frequent placement exclusions |
-| Reddit | Not stated by Reddit; one agency says $5 a day | About 20 optimization events; "Learning Limited" after 7 days for Sales | Bid or budget changes over 20%; targeting, placement or creative changes; pausing 7+ days |
-| ChatGPT ads | $25 per campaign per day (unverified) | No rules published | Can't switch a campaign to conversion bidding or change its goal later |
+| Reddit | Not stated by Reddit; one agency says \$5 a day | About 20 optimization events; "Learning Limited" after 7 days for Sales | Bid or budget changes over 20%; targeting, placement or creative changes; pausing 7+ days |
+| ChatGPT ads | \$25 per campaign per day (unverified) | No rules published | Can't switch a campaign to conversion bidding or change its goal later |
 
 Use each platform's own number. There is no single "20% rule" across platforms.
 
@@ -144,13 +144,13 @@ Results from these come mostly from the platform or a partner. Budget them as te
 
 ## 10. Worked example (made-up numbers)
 
-A store with $45 AOV and break-even ROAS of 2.0x has run TikTok Smart+ web Sales for 3 weeks at $3,000 a week. "TikTok says 3.0x, Shopify barely shows it. Scale or kill?"
+A store with \$45 AOV and break-even ROAS of 2.0x has run TikTok Smart+ web Sales for 3 weeks at \$3,000 a week. "TikTok says 3.0x, Shopify barely shows it. Scale or kill?"
 
-- Spend $9,000; TikTok Conversions value $27,000, so 3.0x.
-- Custom columns: click-through $11,700 (1.3x), view-through $4,500, engaged view-through $10,800. 57% of the claim has no click.
-- Store orders credited to TikTok by UTM clicks: $9,900, so 1.1x. 75% are new customers.
+- Spend \$9,000; TikTok Conversions value \$27,000, so 3.0x.
+- Custom columns: click-through \$11,700 (1.3x), view-through \$4,500, engaged view-through \$10,800. 57% of the claim has no click.
+- Store orders credited to TikTok by UTM clicks: \$9,900, so 1.1x. 75% are new customers.
 - Clicks by placement: 40% from TikTok Ad Network, where store sessions per click are far lower.
-- Above TikTok's test guidance (at least 14 days, budget at least 20x CPA; TikTok doesn't say per day or in total, and $9,000 is 400x the $22.50 break-even CPA): enough data.
+- Above TikTok's test guidance (at least 14 days, budget at least 20x CPA; TikTok doesn't say per day or in total, and \$9,000 is 400x the \$22.50 break-even CPA): enough data.
 
 **Verdict:** unproven, not a scale. On clicks alone TikTok returns 1.3x against a 2.0x break-even; the rest of its 3.0x is views, which only a holdout can test. **Next step:** keep spend flat, move to a manual campaign with TikTok placement only so clicks are on TikTok itself, and run a 3-week region holdout watching store orders, Amazon and branded search, plus a week after. If the store can't get a few dozen orders a day in the holdout regions, cap TikTok at its current spend and cut it if click-only ROAS is still under 1.5x after the placement fix (that line is this store's own choice, not a TikTok rule).
 

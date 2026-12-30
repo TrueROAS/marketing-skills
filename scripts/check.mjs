@@ -62,6 +62,11 @@ for (const { name, dir, label } of skillDirs()) {
   if (!fields.description || fields.description.length > 1024) problems.push(`${label}: description missing or over 1,024 characters (${fields.description?.length ?? 0})`);
   if (/[<>]/.test(fields.description ?? "")) problems.push(`${label}: description must not contain < or >`);
   for (const [key, value] of Object.entries(fields)) if (/: | #/.test(value) || /^['"\[\]{}>|*&!%@`]/.test(value)) problems.push(`${label}: the ${key} line breaks the YAML header (no ": " or " #" inside, no quote or bracket at the start), so the skill would load without it`);
+  // Claude Code swaps a bare $5 for a word typed after /skill-name, so "$5,000" loses its number.
+  text.slice(front[0].length).split("\n").forEach(line => {
+    if (/(?<!\\)\$\d/.test(line)) problems.push(`${label}/SKILL.md: write \\$ before a dollar amount, or Claude drops the number: ${line.trim().slice(0, 80)}`);
+  });
+  if (/\$\d/.test(front[1])) problems.push(`${label}: no dollar amount in the description`);
   const lines = text.split("\n").length;
   if (lines > MAX_LINES) problems.push(`${label}/SKILL.md: ${lines} lines, keep it under ${MAX_LINES} and move detail to references/`);
   if (!existsSync(join(dir, "references", "sources.md"))) problems.push(`${label}: no references/sources.md`);

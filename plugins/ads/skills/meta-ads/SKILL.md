@@ -74,7 +74,7 @@ Meta says an ad set exits learning "as soon as they can deliver stably. This usu
 
 | Always significant (Meta) | Significant only if large (Meta) | Not a reset (Meta, campaign budget) |
 |---|---|---|
-| Any change to targeting, ad creative or optimization event; adding a new ad; pausing the ad set 7 days or longer; changing bid strategy | Budget amount, ad set spending limit, bid control, cost per result goal or ROAS goal amount. Meta's example: $100 to $101 "isn't likely" to reset; $100 to $1000 "one or more ad sets may reenter" | Campaign budget shifting money between ad sets; adding an ad set; a significant edit to one ad set does not reset the others. But changing the campaign budget or the campaign bid strategy "might cause multiple ad sets ... to reenter the learning phase" |
+| Any change to targeting, ad creative or optimization event; adding a new ad; pausing the ad set 7 days or longer; changing bid strategy | Budget amount, ad set spending limit, bid control, cost per result goal or ROAS goal amount. Meta's example: \$100 to \$101 "isn't likely" to reset; \$100 to \$1000 "one or more ad sets may reenter" | Campaign budget shifting money between ad sets; adding an ad set; a significant edit to one ad set does not reset the others. But changing the campaign budget or the campaign bid strategy "might cause multiple ad sets ... to reenter the learning phase" |
 
 "Learning limited" means the ad set "is unlikely to receive about 50 optimization events in the week after your last significant edit". Meta says it "isn't a penalty". Meta's causes: small audience, low budget, low bid or cost control, high auction overlap, an infrequent optimization event, "running too many ads at the same time". Meta's fixes, try in this order: combine ad sets and campaigns, expand the audience, raise the budget or bid control, then move to a more frequent event ("move from purchases to add to cart"). After the last one, check that purchases still follow, because Meta then optimizes for that event.
 
@@ -86,7 +86,7 @@ Meta says a daily budget is a weekly average: it "may spend up to 75% over your 
 
 What Meta says about scaling:
 - Goal-based bidding (cost per result goal or ROAS goal): "Before you scale, run your ... campaigns for at least 3 weeks." "Gradually increase budget. Change bids only after 1 week." "Wait at least 7 days after changing your goal before evaluating performance." Use weekly averages, on a window with 50 to 100 conversions.
-- Meta gives no percentage for "gradually". **There is no Meta 20% rule.** Practitioner Jon Loomer has also shown Meta in-product messages such as "You can increase your daily budget up to $179 without reentering the learning phase" on a $100 budget.
+- Meta gives no percentage for "gradually". **There is no Meta 20% rule.** Practitioner Jon Loomer has also shown Meta in-product messages such as "You can increase your daily budget up to \$179 without reentering the learning phase" on a \$100 budget.
 - Why cost rises with spend: "The delivery system seeks the highest volume opportunities first. When those lower cost opportunities run out, the system may move on to more expensive options."
 
 What practitioners do (say it is a habit):
@@ -177,9 +177,9 @@ Label every rule as Meta's or a practitioner's. Name missing numbers and ask for
 
 ## 12. Worked example (made-up numbers)
 
-> Advantage+ sales campaign, Highest value, campaign budget $1,000 a day, live 5 weeks, out of learning, 7-day click / 1-day engage-through / 1-day view. Last 7 complete days: spend $7,000, 140 Meta purchases, $21,000 Meta purchase value (Meta ROAS 3.0x). Store orders with this campaign's UTMs: $16,800 net (store ROAS 2.4x). Contribution margin 50% on net sales, so break-even ROAS is 2.0x. Question: "Can I scale, and should I switch to a ROAS goal?"
+> Advantage+ sales campaign, Highest value, campaign budget \$1,000 a day, live 5 weeks, out of learning, 7-day click / 1-day engage-through / 1-day view. Last 7 complete days: spend \$7,000, 140 Meta purchases, \$21,000 Meta purchase value (Meta ROAS 3.0x). Store orders with this campaign's UTMs: \$16,800 net (store ROAS 2.4x). Contribution margin 50% on net sales, so break-even ROAS is 2.0x. Question: "Can I scale, and should I switch to a ROAS goal?"
 >
-> **Verdict:** scale in steps on Highest value; a ROAS goal is optional. **Numbers:** store ROAS 2.4x vs break-even 2.0x; 140 purchases a week is well past Meta's ~50. **If they want a ROAS goal:** Meta claims 1.25x what the store matched ($21,000 / $16,800), so the Meta-basis floor is 2.0 x 1.25 = 2.5. Meta's start hint is 10 to 20% under 3.0 = 2.4 to 2.7, so 2.5 to 2.7. Switching bid strategy is a significant edit, and Meta says run goal-based campaigns 3 weeks before scaling, so it delays scaling. **Next step:** $1,000 to $1,200 a day (20%, a practitioner habit), judged after 7 days. Expect some days near $2,100 (up to 75% over). **Watch:** if week 2 shows $19,320 store revenue on $8,400 spend, marginal ROAS is $2,520 / $1,400 = 1.8x, under break-even: go back to $1,000 and work on creative instead.
+> **Verdict:** scale in steps on Highest value; a ROAS goal is optional. **Numbers:** store ROAS 2.4x vs break-even 2.0x; 140 purchases a week is well past Meta's ~50. **If they want a ROAS goal:** Meta claims 1.25x what the store matched (\$21,000 / \$16,800), so the Meta-basis floor is 2.0 x 1.25 = 2.5. Meta's start hint is 10 to 20% under 3.0 = 2.4 to 2.7, so 2.5 to 2.7. Switching bid strategy is a significant edit, and Meta says run goal-based campaigns 3 weeks before scaling, so it delays scaling. **Next step:** \$1,000 to \$1,200 a day (20%, a practitioner habit), judged after 7 days. Expect some days near \$2,100 (up to 75% over). **Watch:** if week 2 shows \$19,320 store revenue on \$8,400 spend, marginal ROAS is \$2,520 / \$1,400 = 1.8x, under break-even: go back to \$1,000 and work on creative instead.
 
 ## Tools that help
 

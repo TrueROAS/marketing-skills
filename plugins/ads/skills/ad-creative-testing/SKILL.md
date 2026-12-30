@@ -35,13 +35,13 @@ If numbers are missing, ask. Never guess a CPA or a purchase count. Before any a
 
 Math: to tell two ads apart at the usual 80% power and 5% error, each needs about **16 / (ln R)²** conversions, where R is the cost gap you want to detect.
 
-| Gap to detect (R) | Conversions per ad | Spend per ad at a $40 CPA |
+| Gap to detect (R) | Conversions per ad | Spend per ad at a \$40 CPA |
 |---|---|---|
-| 3x | 13 | $520 |
-| 2x | 33 | $1,320 |
-| 1.5x | 97 | $3,880 |
-| 1.25x | 321 | $12,840 |
-| 1.1x | 1,761 | $70,440 |
+| 3x | 13 | \$520 |
+| 2x | 33 | \$1,320 |
+| 1.5x | 97 | \$3,880 |
+| 1.25x | 321 | \$12,840 |
+| 1.1x | 1,761 | \$70,440 |
 
 Rules that follow:
 1. Spend per test arm is about conversions needed x expected CPA. If the account cannot afford it in 2 to 4 weeks, test bigger differences or pool ads into concept families.
@@ -100,7 +100,7 @@ Why: Evan Miller's simulation found that checking after every observation and st
 
 Order:
 1. **Tracking first.** If Meta shows purchases and the store shows none for several ads, it is a tracking problem, not bad ads.
-2. **One decision metric**, close to money. Hook rate, hold rate, CTR and landing page views per click explain where an ad loses people. They never pick the winner, and a high hook rate is not a winning ad. Biddy (479 video ads, 17 US accounts, $10.1M, Jun to Aug 2026): the top hook-rate quartile had about 1.5x CTR but about 1.4x CPM and "didn't have a lower cost per purchase". Spend share is not a result either: it is Meta's forecast, and Motion (a vendor) says an ad that wins on spend can still lose money.
+2. **One decision metric**, close to money. Hook rate, hold rate, CTR and landing page views per click explain where an ad loses people. They never pick the winner, and a high hook rate is not a winning ad. Biddy (479 video ads, 17 US accounts, \$10.1M, Jun to Aug 2026): the top hook-rate quartile had about 1.5x CTR but about 1.4x CPM and "didn't have a lower cost per purchase". Spend share is not a result either: it is Meta's forecast, and Motion (a vendor) says an ad that wins on spend can still lose money.
 3. **Range, not point.** Compute each ad's CPA range from its purchase count (section 3). Then:
 
 | What the ranges show | Verdict |
@@ -155,9 +155,9 @@ Read the signals in order: hook rate trend, link CTR trend, CPM together with CT
 
 3. Next round: 2 or 3 new concepts that differ from the running ads on at least 2 dimensions, plus iterations on the best family's weak stage. Motion's help center heuristic (vendor): a high "convert" score with a low "hook" score means keep the body and write new hooks.
 4. Avoid clickbait hooks. Meta says "Engaging in clickbait and engagement bait does not improve ad performance."
-5. Expect few winners, and size volume to spend. Motion's 2026 benchmarks (vendor data, 578,750 Meta creatives, Sep 2025 to Jan 2026): 3.7% of creatives became spend winners in accounts under $10k a month and 8.2% over $1M. More launches find more winners because there are more tests, not better odds. Creatives tested per week in Motion's data, by monthly Meta spend:
+5. Expect few winners, and size volume to spend. Motion's 2026 benchmarks (vendor data, 578,750 Meta creatives, Sep 2025 to Jan 2026): 3.7% of creatives became spend winners in accounts under \$10k a month and 8.2% over \$1M. More launches find more winners because there are more tests, not better odds. Creatives tested per week in Motion's data, by monthly Meta spend:
 
-| Under $10k | $10k to $50k | $50k to $200k | $200k to $1M | Over $1M |
+| Under \$10k | \$10k to \$50k | \$50k to \$200k | \$200k to \$1M | Over \$1M |
 |---|---|---|---|---|
 | 2.8 | 4.1 | 6.6 | 11.2 | 18.8 |
 
@@ -175,16 +175,16 @@ That is association, not cause. Math: at about a 5% hit rate, one winner takes a
 
 ## 11. Worked example (made-up numbers)
 
-> Advantage+ sales campaign, $1,000 a day, target CPA $40. A 14-day Meta creative test gave three new concepts 20% of budget, about $933 each. Incumbent A ran on the rest. Account median hook rate 25%.
+> Advantage+ sales campaign, \$1,000 a day, target CPA \$40. A 14-day Meta creative test gave three new concepts 20% of budget, about \$933 each. Incumbent A ran on the rest. Account median hook rate 25%.
 >
 > | Ad | Concept | Spend | Purchases | CPA | CPA range (95%) | Hook | Hold |
 > |---|---|---|---|---|---|---|---|
-> | A | Founder demo (incumbent) | $11,200 | 320 | $35 | $31 to $39 | 26% | 6% |
-> | B | Customer unboxing | $933 | 21 | $44 | $29 to $72 | 31% | 5% |
-> | C | Founder story, new angle | $933 | 30 | $31 | $22 to $46 | 19% | 8% |
-> | D | Static price offer | $933 | 9 | $104 | $55 to $227 | n/a | n/a |
+> | A | Founder demo (incumbent) | \$11,200 | 320 | \$35 | \$31 to \$39 | 26% | 6% |
+> | B | Customer unboxing | \$933 | 21 | \$44 | \$29 to \$72 | 31% | 5% |
+> | C | Founder story, new angle | \$933 | 30 | \$31 | \$22 to \$46 | 19% | 8% |
+> | D | Static price offer | \$933 | 9 | \$104 | \$55 to \$227 | n/a | n/a |
 >
-> **Verdict:** cut D (even its best case, $55, misses the $40 target). No winner between A, B and C: their ranges overlap. B's high hook rate did not buy cheaper purchases. **Next step:** leave B and C running (Meta keeps test ads live), judge them again when each passes about 33 purchases. **Brief:** C holds best but hooks worst (19% vs 25%), so make 3 new openings for C. Add 2 new concepts that differ from A on angle and format, for example a comparison angle as a short creator video.
+> **Verdict:** cut D (even its best case, \$55, misses the \$40 target). No winner between A, B and C: their ranges overlap. B's high hook rate did not buy cheaper purchases. **Next step:** leave B and C running (Meta keeps test ads live), judge them again when each passes about 33 purchases. **Brief:** C holds best but hooks worst (19% vs 25%), so make 3 new openings for C. Add 2 new concepts that differ from A on angle and format, for example a comparison angle as a short creator video.
 
 ## Tools that help
 

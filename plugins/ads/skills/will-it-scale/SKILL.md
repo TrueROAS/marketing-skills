@@ -145,7 +145,7 @@ Our proposed line: a step is **readable** when the half-width is at most half of
 | Platform | How to get a readable step |
 |---|---|
 | Google | Budget changes take effect immediately and do not trigger Learning, so one larger step works when the campaign is Limited by budget. If it is target-limited, the lever is the target, and a lower target lowers the margin |
-| Meta | Meta gives no percentage: a budget change "may or may not be significant, depending on the magnitude" ($100 to $101 unlikely to reset learning, $100 to $1,000 may). For cost or ROAS goals Meta says run 3 weeks before scaling, then "gradually increase budget". Reach the readable level through several dated steps, then read the whole move against the pre-scale baseline |
+| Meta | Meta gives no percentage: a budget change "may or may not be significant, depending on the magnitude" (\$100 to \$101 unlikely to reset learning, \$100 to \$1,000 may). For cost or ROAS goals Meta says run 3 weeks before scaling, then "gradually increase budget". Reach the readable level through several dated steps, then read the whole move against the pre-scale baseline |
 | TikTok | At most +30% per change after learning (+40% during), no more often than every two days. Its best-practices page says 50%; use the stricter. Read over more than one week |
 
 There is no Meta "20% rule". Raising 20 to 25% at a time is a practitioner habit for stability; fine for that, useless for measurement unless several steps are judged together.

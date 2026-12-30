@@ -4,7 +4,7 @@ Two kinds of test that try to make the skills fail. Every store, product, quote 
 
 | File | What it tests | Cases |
 |---|---|---|
-| [`routing.json`](routing.json) | Does the right skill load for the words a founder or media buyer actually types? Includes questions that should load no skill from this repo, and near-miss pairs that test the boundaries between neighbouring skills | 121 |
+| [`routing.json`](routing.json) | Does the right skill load for the words a founder or media buyer actually types? Includes questions that should load no skill from this repo, and near-miss pairs that test the boundaries between neighbouring skills | 126 |
 | [`behaviour/<skill>.json`](behaviour) | Once loaded, does the skill do what it promises and avoid what it forbids? One file per skill, 2 to 4 cases each, many of them bait | 99 |
 
 Nothing here runs on install. The evals live outside the skill folders, so no installed skill loads them, and the runner below only runs when you call it.

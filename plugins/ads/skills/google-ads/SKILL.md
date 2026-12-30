@@ -132,7 +132,7 @@ Results disagree. Google reports 7% more conversions or value at a similar CPA o
 
 ## 4. Demand Gen and YouTube
 
-Conversion-focused YouTube now runs in Demand Gen or PMax: video action campaigns were upgraded to Demand Gen, the last by Apr 2026 (Google's page, unverified). Trade press reports standalone Display is being folded into Demand Gen too (unverified; end dates differ). Google's budget advice: at least 10x target CPA (one page) or 20x (another), "at least $100 USD per day, per ad group" to avoid a cold start and $500 per ad group per day for "effective and efficient performance". Below that, read Demand Gen as reach, not as a conversion test. YouTube engaged views (10 seconds of a skippable ad, 5 for in-feed or Shorts) count as conversions; split them out with Segment, Conversions, Ad event type. Details in `references/campaign-types.md`.
+Conversion-focused YouTube now runs in Demand Gen or PMax: video action campaigns were upgraded to Demand Gen, the last by Apr 2026 (Google's page, unverified). Trade press reports standalone Display is being folded into Demand Gen too (unverified; end dates differ). Google's budget advice: at least 10x target CPA (one page) or 20x (another), "at least \$100 USD per day, per ad group" to avoid a cold start and \$500 per ad group per day for "effective and efficient performance". Below that, read Demand Gen as reach, not as a conversion test. YouTube engaged views (10 seconds of a skippable ad, 5 for in-feed or Shorts) count as conversions; split them out with Segment, Conversions, Ad event type. Details in `references/campaign-types.md`.
 
 ## 5. How to answer
 
@@ -148,11 +148,11 @@ Use the account currency. Don't recommend a second change inside the evaluation 
 
 ## 6. Worked example (made-up numbers)
 
-A store with break-even ROAS of 2.5x on net sales asks: "PMax shows 6.0x on Max conversion value with a 400% target. Should I raise the budget from $300 to $450 a day?"
+A store with break-even ROAS of 2.5x on net sales asks: "PMax shows 6.0x on Max conversion value with a 400% target. Should I raise the budget from \$300 to \$450 a day?"
 
-- Last 30 complete days: PMax cost $9,000, Conv. value $54,000, so 6.0x.
-- Step 1: segmenting by conversion action shows "Purchase (Google tag)" $27,000 and "GA4 purchase" $27,000, both Primary. Each order is counted twice. Real value is about $27,000, so 3.0x.
-- Step 5: brand exclusions are off. The PMax search terms report puts $9,000 of the $27,000 value on brand queries. Non-brand value is $18,000 on less than $9,000 of spend: about 2.0x to 2.2x, below the 2.5x break-even.
+- Last 30 complete days: PMax cost \$9,000, Conv. value \$54,000, so 6.0x.
+- Step 1: segmenting by conversion action shows "Purchase (Google tag)" \$27,000 and "GA4 purchase" \$27,000, both Primary. Each order is counted twice. Real value is about \$27,000, so 3.0x.
+- Step 5: brand exclusions are off. The PMax search terms report puts \$9,000 of the \$27,000 value on brand queries. Non-brand value is \$18,000 on less than \$9,000 of spend: about 2.0x to 2.2x, below the 2.5x break-even.
 - The bidder has been aiming at 400% on doubled values, which is about 2.0x in real money.
 
 **Verdict:** don't scale. Fix the counting first. **Next step:** set "GA4 purchase" to Secondary today, turn on brand exclusions in PMax (keep the brand exact-match Search campaign), and set the target from break-even and the profit goal. Expect up to 7 days of Learning from the goal change, then read non-brand ROAS by conversion time after 2 conversion cycles or 2 weeks. **Would change the verdict:** non-brand ROAS above 2.5x on that clean read.

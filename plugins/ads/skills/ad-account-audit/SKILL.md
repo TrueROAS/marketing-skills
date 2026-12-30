@@ -189,15 +189,15 @@ Use store-verified numbers for money; show platform numbers beside them, labeled
 
 ## 6. Worked example (made-up numbers)
 
-A store with net sales of $300,000 a month and contribution margin of 40% (break-even ROAS 2.5x) spends $75,000: Meta $45,000, Google $25,000, TikTok $5,000.
+A store with net sales of \$300,000 a month and contribution margin of 40% (break-even ROAS 2.5x) spends \$75,000: Meta \$45,000, Google \$25,000, TikTok \$5,000.
 
-1. **Google double count.** "Purchase (Google tag)" and "GA4 purchase" are both Primary and each shows about the store's Google order count. Google reports 7.0x; real is near 3.5x. Money at stake: all $25,000 a month is bid on doubled values. High confidence, 10 minutes. Expected: Google purchases near the store's Google-credited orders; check after 2 conversion cycles or 2 weeks. Rule in google-ads.
-2. **Meta prospecting ad sets below break-even.** Three ad sets spent $9,000 at store-verified ROAS of 1.4x on 60+ orders each; the high end of each range is under 2.5x. Money: $9,000 x (1 - 1.4/2.5) = about $3,960 a month. High confidence. Cut, per cut-keep-or-scale.
-3. **Meta retargeting never tested.** $8,000 a month at 6.0x store-verified, 80% existing customers. Up to $8,000 a month at stake, low confidence until a holdout. Test before scaling or cutting, per platform-vs-store-roas.
-4. **TikTok unproven.** Platform 2.9x, click-only 1.1x, 45% of clicks from TikTok Ad Network. Money if views are worth nothing: $5,000 x (1 - 1.1/2.5) = $2,800 a month. Medium confidence. TikTok-only placements and a holdout, per other-ad-platforms.
+1. **Google double count.** "Purchase (Google tag)" and "GA4 purchase" are both Primary and each shows about the store's Google order count. Google reports 7.0x; real is near 3.5x. Money at stake: all \$25,000 a month is bid on doubled values. High confidence, 10 minutes. Expected: Google purchases near the store's Google-credited orders; check after 2 conversion cycles or 2 weeks. Rule in google-ads.
+2. **Meta prospecting ad sets below break-even.** Three ad sets spent \$9,000 at store-verified ROAS of 1.4x on 60+ orders each; the high end of each range is under 2.5x. Money: \$9,000 x (1 - 1.4/2.5) = about \$3,960 a month. High confidence. Cut, per cut-keep-or-scale.
+3. **Meta retargeting never tested.** \$8,000 a month at 6.0x store-verified, 80% existing customers. Up to \$8,000 a month at stake, low confidence until a holdout. Test before scaling or cutting, per platform-vs-store-roas.
+4. **TikTok unproven.** Platform 2.9x, click-only 1.1x, 45% of clicks from TikTok Ad Network. Money if views are worth nothing: \$5,000 x (1 - 1.1/2.5) = \$2,800 a month. Medium confidence. TikTok-only placements and a holdout, per other-ad-platforms.
 5. **Defaults.** Product browsing is on for all Meta ads since 28 Oct; brand exclusions off in PMax. Unquantified, 30 minutes.
 
-**Health and coverage:** 17 of 23 checks passed (74%); coverage 23 of 27 (85%): no search terms report or product report, so find-ad-waste's Google hunts are unknown. **Verdict:** fix Google's counting today; about $3,960 a month is clearly lost on Meta prospecting and up to $10,800 more is unproven. **Missing:** MISSING search terms report and product report (could add Google waste). **Next step:** set "GA4 purchase" to Secondary, then cut the three ad sets.
+**Health and coverage:** 17 of 23 checks passed (74%); coverage 23 of 27 (85%): no search terms report or product report, so find-ad-waste's Google hunts are unknown. **Verdict:** fix Google's counting today; about \$3,960 a month is clearly lost on Meta prospecting and up to \$10,800 more is unproven. **Missing:** MISSING search terms report and product report (could add Google waste). **Next step:** set "GA4 purchase" to Secondary, then cut the three ad sets.
 
 ## Tools that help
 

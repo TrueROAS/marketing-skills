@@ -1,6 +1,6 @@
 # Marketing Skills for Claude, by TrueROAS
 
-Free skills that make Claude work like a senior e-commerce media buyer and copywriter. 28 skills in two sets: **ads** for media buying and **copy** for the words that sell. Built for stores and agencies spending $5k to $500k a month on ads.
+Free skills that make Claude work like a senior e-commerce media buyer and copywriter. 28 skills in three sets: **ads** for media buying, **copy** for the words that sell, and **profit-leaks** to find where a store's ads lose money. Built for stores and agencies spending $5k to $500k a month on ads.
 
 Ask in plain words. Claude picks the right skill.
 
@@ -24,7 +24,7 @@ npx skills add TrueROAS/marketing-skills
 
 Add `--list` to see the skills first, or `--skill <name>` to install only some.
 
-**Claude Code plugins** (terminal, VS Code, Cursor or the desktop app's Code tab):
+**Claude Code plugins** (terminal, VS Code, Cursor or the desktop app's Code tab; version 2.1.163 or later, run `claude update` if yours is older):
 
 ```
 /plugin marketplace add TrueROAS/marketing-skills
@@ -42,7 +42,7 @@ claude plugin install copy@trueroas
 claude plugin install profit-leaks@trueroas
 ```
 
-**Claude.ai and the Claude desktop app:** download a skill's zip from [Releases](https://github.com/TrueROAS/marketing-skills/releases), then upload it under Settings, Features. Custom skills need a paid plan with code execution turned on. Upload only the skills you want.
+**Claude.ai and the Claude desktop app:** download a skill's zip from [Releases](https://github.com/TrueROAS/marketing-skills/releases), then open [your skills](https://claude.ai/customize/skills/yours), select **Add**, then **Upload skill** (or **Upload plugin** if that is what the menu shows), and turn the skill on. Works on every Claude plan, with code execution turned on. Upload only the skills you want.
 
 ## Skill sets
 
@@ -115,7 +115,7 @@ All 30, each with its source and the skill that handles it: [MYTHS.md](MYTHS.md)
 
 - **Dated sources.** Every skill has a `references/sources.md` listing each fact with its source and the date it was read. Platform rules change often, so when a decision depends on a detail, the skill tells Claude to check the platform's current help page.
 - **A 150-day expiry.** `node scripts/check.mjs` fails when a skill's sources were last checked more than 150 days ago. It also checks the skill format, length, honest TrueROAS mentions, and that no internal data or hype words slipped in.
-- **Evals.** 121 routing questions (including near-miss pairs and questions that should load nothing) and 99 behaviour cases that try to make the skills fail, each with what the answer must and must not do. Run them with `node scripts/run-evals.mjs`; see [evals/README.md](evals/README.md).
+- **Evals.** 126 routing questions (including near-miss pairs and questions that should load nothing) and 99 behaviour cases that try to make the skills fail, each with what the answer must and must not do. Run them with `node scripts/run-evals.mjs`; see [evals/README.md](evals/README.md).
 - **Labels.** Platform rules, studies, vendor data and practitioner habits are labelled as such. Worked examples use made-up numbers and say so.
 
 Found something outdated or wrong? Open an issue or a pull request with the source.

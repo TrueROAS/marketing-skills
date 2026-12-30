@@ -117,7 +117,7 @@ TikTok's TopView spec page (updated Oct 2026) says non-Spark captions "support m
 - **Health, weight loss, before and after.** Meta's Health and Wellness page (read 5 Nov 2026) requires 18+ targeting for weight loss, supplement and cosmetic ads, bars statements of inferiority about appearance, and allows before-and-after for cosmetic products in 18+ ads. Older guides say before-and-after is banned. Detail in `copy-check`; read the page before running one.
 - **AI rewrites.** Meta says some Advantage+ creative enhancements "may be turned on by default" and that the text you upload "may be adjusted". If exact wording matters (a regulated claim, a price, a legal line), check the ad's enhancement settings with the `meta-ads` skill and screenshot them.
 - **Regulated claims.** In supplements, skincare, finance, kids' products and comparisons, write the strong version and list each claim for the merchant's legal review, instead of quietly softening it.
-- **Pressure.** "Ends tonight", "only 12 left" and "was $80" only when true for everyone, from the real end date, live stock and a real previous price. Design and checks live in `offer-and-promo-design`.
+- **Pressure.** "Ends tonight", "only 12 left" and "was \$80" only when true for everyone, from the real end date, live stock and a real previous price. Design and checks live in `offer-and-promo-design`.
 
 ## 9. Final pass
 
@@ -142,18 +142,18 @@ End with the next step: test with `ad-creative-testing`, which sets spend per ar
 
 ## 11. Worked example (made-up product, quotes and numbers)
 
-> Merino running socks, $24 a pair, 3-pack $60, free returns within 60 days. 40 reviews pulled: 14 mention socks that "don't slide down", 9 mention dry feet on wet runs. Repeated ad comment: "too hot for summer?"
+> Merino running socks, \$24 a pair, 3-pack \$60, free returns within 60 days. 40 reviews pulled: 14 mention socks that "don't slide down", 9 mention dry feet on wet runs. Repeated ad comment: "too hot for summer?"
 >
 > **Concept A.** Angle: the heel that stays put. Evidence: 14 of 40 reviews. Cold, problem-aware. Bet: angle (against the current "soft merino" ad).
 > Primary text: "If your socks slip under your heel by the third mile, try these. A ribbed band across the arch holds them in place." (115 characters)
 > Headline: "Running socks that stay up" (26 characters)
 >
 > **Concept B.** Same audience, angle: dry feet in the rain. Evidence: 9 of 40 reviews. Bet: angle.
-> Primary text: "'Ran a wet half marathon and my feet were still dry at the end.' Merino, light cushion, $24." (92 characters)
+> Primary text: "'Ran a wet half marathon and my feet were still dry at the end.' Merino, light cushion, \$24." (92 characters)
 > Headline: "Dry feet at mile 13" (19 characters)
 >
 > **Concept C.** Concept A's angle with the 3-pack. Bet: offer.
-> Headline: "3 pairs, $60, free returns" (26 characters)
+> Headline: "3 pairs, \$60, free returns" (26 characters)
 >
 > **Retargeting**, answering the summer comment: "Merino in July is a fair question. The light pair has a mesh top that lets heat out, and you can send them back within 60 days if they run warm." (144 characters)
 >

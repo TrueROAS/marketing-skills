@@ -49,14 +49,14 @@ A fail here stops the launch. Every number after launch rests on it. The full se
 |---|---|
 | Meta | About 50 results in the week after the last significant edit, per ad set. Goal-based bidding: 50 to 100 or more weekly conversions. No history: run Highest volume or Highest value about 2 weeks first |
 | Google Search, Shopping | Target ROAS needs at least 15 conversions in the past 30 days. Report values for 4 weeks or 1 to 2 conversion cycles, whichever is longer, before setting a target |
-| Google Demand Gen | Budget at least 10x target CPA (performance guide) or 20x (low-budget page); at least $100 a day per ad group "will help avoid a cold start" |
-| TikTok | Campaign over $50 a day, ad group over $20 a day. Rule of thumb: ad group daily budget about 10x target CPA. Learning volatility "typically declines after about 25 campaign results or 7 days" (older TikTok material says 50) |
+| Google Demand Gen | Budget at least 10x target CPA (performance guide) or 20x (low-budget page); at least \$100 a day per ad group "will help avoid a cold start" |
+| TikTok | Campaign over \$50 a day, ad group over \$20 a day. Rule of thumb: ad group daily budget about 10x target CPA. Learning volatility "typically declines after about 25 campaign results or 7 days" (older TikTok material says 50) |
 | Pinterest | No general minimum. Performance+: daily budget at least 5x the cost-per-result goal, and Sales "perform best with 50+ conversion events per week" |
-| Snapchat | $5 a day per ad set minimum; Snap's pricing page suggests $20 to $50 (search excerpt), its e-commerce guide at least $30 |
+| Snapchat | \$5 a day per ad set minimum; Snap's pricing page suggests \$20 to \$50 (search excerpt), its e-commerce guide at least \$30 |
 | Reddit | About 20 optimization events |
-| ChatGPT ads | $25 per campaign per day minimum (OpenAI help, search excerpt); no published learning rules |
+| ChatGPT ads | \$25 per campaign per day minimum (OpenAI help, search excerpt); no published learning rules |
 
-Math: purchases per week = weekly budget / expected CPA. At a $40 CPA, Meta's 50 a week needs about $2,000 a week, about $290 a day, per ad set.
+Math: purchases per week = weekly budget / expected CPA. At a \$40 CPA, Meta's 50 a week needs about \$2,000 a week, about \$290 a day, per ad set.
 
 ## 3. Gate 3: structure
 
@@ -151,9 +151,9 @@ Math for the kill rule: an ad set whose true CPA equals the target gets zero pur
 
 ## 11. Worked example (made-up numbers)
 
-> **Example only. All numbers are invented.** A store launching TikTok for the first time: Smart+ web Sales, $150 a day in one ad group, target CPA $45, 12 videos, Shopify app on Standard data sharing, launch in 3 days.
+> **Example only. All numbers are invented.** A store launching TikTok for the first time: Smart+ web Sales, \$150 a day in one ad group, target CPA \$45, 12 videos, Shopify app on Standard data sharing, launch in 3 days.
 >
-> **Verdict: not ready.** **Blockers:** (1) Tracking: the app is on Standard (Pixel only); switch to Enhanced, place a test order, and check it shows once in TikTok and once in the store. (2) Budget: $150 a day is 3.3x the $45 CPA, a third of TikTok's 10x rule of thumb, so learning will be slow; keep one ad group and accept a longer read, or wait for more budget. **Fixes:** decide placements now; Smart+ runs on TikTok Ad Network by default and excluding it needs a non-Smart+ campaign. Choose the attribution window before publishing; it cannot be changed afterwards. **Plan:** decision metric store-verified CPA; first look day 3; first judge day 14, when the test has spent about $2,100, above TikTok's 20x CPA test budget ($900, read as a total; TikTok does not say per day or in total); no purchase after $135 (3x the CPA) triggers a tracking check first, and a pause only if tracking is fine; budget changes no more often than every 2 days.
+> **Verdict: not ready.** **Blockers:** (1) Tracking: the app is on Standard (Pixel only); switch to Enhanced, place a test order, and check it shows once in TikTok and once in the store. (2) Budget: \$150 a day is 3.3x the \$45 CPA, a third of TikTok's 10x rule of thumb, so learning will be slow; keep one ad group and accept a longer read, or wait for more budget. **Fixes:** decide placements now; Smart+ runs on TikTok Ad Network by default and excluding it needs a non-Smart+ campaign. Choose the attribution window before publishing; it cannot be changed afterwards. **Plan:** decision metric store-verified CPA; first look day 3; first judge day 14, when the test has spent about \$2,100, above TikTok's 20x CPA test budget (\$900, read as a total; TikTok does not say per day or in total); no purchase after \$135 (3x the CPA) triggers a tracking check first, and a pause only if tracking is fine; budget changes no more often than every 2 days.
 
 ## Tools that help
 

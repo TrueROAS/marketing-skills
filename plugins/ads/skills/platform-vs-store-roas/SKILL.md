@@ -106,7 +106,7 @@ The evidence points both ways. A vendor's 640 Meta incrementality tests found 7-
 | Size of brand | What is realistic | Notes |
 |---|---|---|
 | A few orders a day | New-customer numbers as the everyday proxy; a careful on/off test read on total store orders; a post-purchase survey as a check on view-through claims | Counting noise alone is large. Meta's Incremental attribution setting is free to turn on but is a model, not a test |
-| About 1,000 conversions in the test window and at least $5,000 of campaign budget | Google Conversion Lift (user-based); Meta Conversion Lift if eligible | Google's minimums; Meta's minimums were not verified (vendors disagree) |
+| About 1,000 conversions in the test window and at least \$5,000 of campaign budget | Google Conversion Lift (user-based); Meta Conversion Lift if eligible | Google's minimums; Meta's minimums were not verified (vendors disagree) |
 | Many regions with steady daily orders | Geo holdout, DIY or with a vendor | Design in [references/incrementality.md](references/incrementality.md) |
 | Three or more years of steady weekly multi-channel spend | MMM (Google Meridian, Meta Robyn), calibrated with experiments | Meridian's docs say two years of weekly national data is too little to estimate reliably, and suggest three years as one option |
 

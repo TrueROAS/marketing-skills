@@ -105,7 +105,7 @@ Load and run the `copy-check` skill (not optional) on every subject, preview, em
 
 ## 11. Worked example (made-up store and numbers)
 
-> Checkout abandonment, linen bedding, AOV $140. Today: one email after 4 hours with 15% off. 90 days: 2,400 recipients, $9,600 attributed revenue, $4.00 per recipient. The cart flow also fires for the same people (no filter), so many get two reminders, one with a code.
+> Checkout abandonment, linen bedding, AOV \$140. Today: one email after 4 hours with 15% off. 90 days: 2,400 recipients, \$9,600 attributed revenue, \$4.00 per recipient. The cart flow also fires for the same people (no filter), so many get two reminders, one with a code.
 >
 > **Fix the plumbing:** exclude people who started checkout from the cart flow; exit on order.
 > **Rewrite:** email 1 without a discount, answering the top return reason (fit):
@@ -114,7 +114,7 @@ Load and run the `copy-check` skill (not optional) on every subject, preview, em
 > SMS 1 (consent given): "Acme Linen: your duvet cover is saved. Back to checkout: example.com/c/8Kx Reply STOP to opt out" (96 characters with a placeholder link, GSM-7, 1 segment).
 > Email 2, the next day: proof and the care guide. Email 3, two days later: 10% off with a real 48-hour end, only if margin allows.
 >
-> **Read:** revenue per recipient for the flow after 4 weeks, against $4.00, with unsubscribe rate as the cost. Rollback, decided before the change: if revenue per recipient and placed orders per recipient are both below the old flow's, restore the old email 1.
+> **Read:** revenue per recipient for the flow after 4 weeks, against \$4.00, with unsubscribe rate as the cost. Rollback, decided before the change: if revenue per recipient and placed orders per recipient are both below the old flow's, restore the old email 1.
 
 ## References
 

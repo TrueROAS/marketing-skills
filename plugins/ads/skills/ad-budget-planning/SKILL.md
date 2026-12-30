@@ -77,9 +77,9 @@ b comes from two spend levels: b = ln(R2 / R1) / ln(S2 / S1), using months witho
 | Platform | Floor worth planning around |
 |---|---|
 | Meta | About 50 optimisation events a week per ad set to exit learning, so roughly 50 x cost per result a week. Cost per result goal: daily budget at least 5x the goal. Meta's peak-season post (via trade press): most ad sets a budget can feed = weekly budget / (cost per result x 50) |
-| Google | Target ROAS needs 15 conversions in 30 days (Search, Shopping); judge Smart Bidding on 30 conversions, 50 for Target ROAS, over a month or longer. Demand Gen: Google's pages say 10x to 20x target CPA and $100 a day per ad group |
-| TikTok | Campaign over $50 a day, ad group over $20; TikTok's rule of thumb is an ad group daily budget of 10x target CPA; for tests, at least 14 days and 20x CPA |
-| Others | Pinterest Performance+: daily budget at least 5x the cost-per-result goal. Snapchat: $5 a day minimum; Snap's pricing page suggests $20 to $50 (search excerpt), its e-commerce guide at least $30. Microsoft: no public minimum |
+| Google | Target ROAS needs 15 conversions in 30 days (Search, Shopping); judge Smart Bidding on 30 conversions, 50 for Target ROAS, over a month or longer. Demand Gen: Google's pages say 10x to 20x target CPA and \$100 a day per ad group |
+| TikTok | Campaign over \$50 a day, ad group over \$20; TikTok's rule of thumb is an ad group daily budget of 10x target CPA; for tests, at least 14 days and 20x CPA |
+| Others | Pinterest Performance+: daily budget at least 5x the cost-per-result goal. Snapchat: \$5 a day minimum; Snap's pricing page suggests \$20 to \$50 (search excerpt), its e-commerce guide at least \$30. Microsoft: no public minimum |
 
 3. **Budget for new creative.** Meta's own post (19 Nov 2024) recommends putting 20 to 30% of the ad budget toward testing new ads, launched weekly. Treat that as Meta's suggestion, sized to what the team can make.
 4. **Judge prospecting on new customers.** Cap retargeting and brand search until a holdout shows they add sales that would not happen anyway.
@@ -141,7 +141,7 @@ Missing: <data that would change the plan>.
 > - Meta: last month's step from €800 to €1,000 a day read 2.3x marginal, range 1.6x to 3.0x. Spans break-even: hold at €30,000, extend the read.
 > - Google: budget-limited, no step measured. This month's one test step: +50% to €18,000. Google budget changes do not trigger Learning. Rollback if marginal is under 2.0x after 2 weeks.
 > - Brand: hold at €3,000 and plan a 2 to 4 week holdout; 12x says nothing about what it adds.
-> - TikTok test: target CPA €40. TikTok's test guidance says at least 20x CPA without saying per day or in total; read as a total, that is €800 over at least 14 days (about €57 a day, above the $50 campaign floor, far below the 10x-CPA-a-day rule of thumb). Judge over weeks, on new customers.
+> - TikTok test: target CPA €40. TikTok's test guidance says at least 20x CPA without saying per day or in total; read as a total, that is €800 over at least 14 days (about €57 a day, above the \$50 campaign floor, far below the 10x-CPA-a-day rule of thumb). Judge over weeks, on new customers.
 > - Total €51,800 (from €45,000). Mid-month on day 12, Meta shows €13,500 against €12,000 planned. The gate: yesterday ran 65% over its daily budget, inside Meta's 75% day allowance, and the week is under 7x. No flag. Required daily from here: (€30,000 - €13,500) / 18 = **€917**.
 
 ## Tools that help
